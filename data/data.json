@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-11-28T12:40:12.990Z",
-  "lastSuccessAt": "2026-11-28T12:40:12.990Z",
+  "generatedAt": "2026-11-29T04:41:49.805Z",
+  "lastSuccessAt": "2026-11-29T04:41:49.805Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -15,14 +15,14 @@
         "abbr": "SAP",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
         "rank": 1,
-        "pj": 17,
-        "g": 11,
+        "pj": 18,
+        "g": 12,
         "e": 1,
         "p": 5,
-        "gf": 34,
-        "gc": 16,
-        "dg": 18,
-        "pts": 34
+        "gf": 37,
+        "gc": 17,
+        "dg": 20,
+        "pts": 37
       },
       {
         "id": "7239",
@@ -31,14 +31,14 @@
         "abbr": "CAR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
         "rank": 2,
-        "pj": 17,
-        "g": 11,
+        "pj": 18,
+        "g": 12,
         "e": 1,
         "p": 5,
-        "gf": 34,
+        "gf": 36,
         "gc": 21,
-        "dg": 13,
-        "pts": 34
+        "dg": 15,
+        "pts": 37
       },
       {
         "id": "20705",
@@ -47,14 +47,14 @@
         "abbr": "SSJ",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
         "rank": 3,
-        "pj": 17,
-        "g": 10,
+        "pj": 18,
+        "g": 11,
         "e": 3,
         "p": 4,
-        "gf": 34,
-        "gc": 25,
-        "dg": 9,
-        "pts": 33
+        "gf": 36,
+        "gc": 26,
+        "dg": 10,
+        "pts": 36
       },
       {
         "id": "2057",
@@ -63,14 +63,14 @@
         "abbr": "ALA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
         "rank": 4,
-        "pj": 17,
+        "pj": 18,
         "g": 8,
-        "e": 5,
+        "e": 6,
         "p": 4,
-        "gf": 28,
-        "gc": 17,
+        "gf": 29,
+        "gc": 18,
         "dg": 11,
-        "pts": 29
+        "pts": 30
       },
       {
         "id": "859",
@@ -79,14 +79,14 @@
         "abbr": "ADSC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
         "rank": 5,
-        "pj": 17,
+        "pj": 18,
         "g": 8,
-        "e": 3,
+        "e": 4,
         "p": 6,
-        "gf": 19,
-        "gc": 21,
+        "gf": 20,
+        "gc": 22,
         "dg": -2,
-        "pts": 27
+        "pts": 28
       },
       {
         "id": "7237",
@@ -95,13 +95,13 @@
         "abbr": "PUN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
         "rank": 6,
-        "pj": 17,
+        "pj": 18,
         "g": 6,
         "e": 4,
-        "p": 7,
-        "gf": 19,
-        "gc": 24,
-        "dg": -5,
+        "p": 8,
+        "gf": 20,
+        "gc": 26,
+        "dg": -6,
         "pts": 22
       },
       {
@@ -111,13 +111,13 @@
         "abbr": "ISC",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
         "rank": 7,
-        "pj": 17,
+        "pj": 18,
         "g": 5,
         "e": 5,
-        "p": 7,
-        "gf": 21,
-        "gc": 29,
-        "dg": -8,
+        "p": 8,
+        "gf": 22,
+        "gc": 32,
+        "dg": -10,
         "pts": 20
       },
       {
@@ -159,17 +159,17 @@
         "abbr": "ZEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
         "rank": 10,
-        "pj": 17,
+        "pj": 18,
         "g": 2,
         "e": 5,
-        "p": 10,
+        "p": 11,
         "gf": 13,
-        "gc": 31,
-        "dg": -18,
+        "gc": 33,
+        "dg": -20,
         "pts": 11
       }
     ],
-    "updatedAt": "2026-11-28T12:40:11.888Z",
+    "updatedAt": "2026-11-29T04:41:48.128Z",
     "stale": false
   },
   "tables": {
@@ -185,14 +185,14 @@
           "abbr": "SAP",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
           "rank": 1,
-          "pj": 17,
-          "g": 11,
+          "pj": 18,
+          "g": 12,
           "e": 1,
           "p": 5,
-          "gf": 34,
-          "gc": 16,
-          "dg": 18,
-          "pts": 34
+          "gf": 37,
+          "gc": 17,
+          "dg": 20,
+          "pts": 37
         },
         {
           "id": "7239",
@@ -201,14 +201,14 @@
           "abbr": "CAR",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
           "rank": 2,
-          "pj": 17,
-          "g": 11,
+          "pj": 18,
+          "g": 12,
           "e": 1,
           "p": 5,
-          "gf": 34,
+          "gf": 36,
           "gc": 21,
-          "dg": 13,
-          "pts": 34
+          "dg": 15,
+          "pts": 37
         },
         {
           "id": "20705",
@@ -217,14 +217,14 @@
           "abbr": "SSJ",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "rank": 3,
-          "pj": 17,
-          "g": 10,
+          "pj": 18,
+          "g": 11,
           "e": 3,
           "p": 4,
-          "gf": 34,
-          "gc": 25,
-          "dg": 9,
-          "pts": 33
+          "gf": 36,
+          "gc": 26,
+          "dg": 10,
+          "pts": 36
         },
         {
           "id": "2057",
@@ -233,14 +233,14 @@
           "abbr": "ALA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
           "rank": 4,
-          "pj": 17,
+          "pj": 18,
           "g": 8,
-          "e": 5,
+          "e": 6,
           "p": 4,
-          "gf": 28,
-          "gc": 17,
+          "gf": 29,
+          "gc": 18,
           "dg": 11,
-          "pts": 29
+          "pts": 30
         },
         {
           "id": "859",
@@ -249,14 +249,14 @@
           "abbr": "ADSC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
           "rank": 5,
-          "pj": 17,
+          "pj": 18,
           "g": 8,
-          "e": 3,
+          "e": 4,
           "p": 6,
-          "gf": 19,
-          "gc": 21,
+          "gf": 20,
+          "gc": 22,
           "dg": -2,
-          "pts": 27
+          "pts": 28
         },
         {
           "id": "7237",
@@ -265,13 +265,13 @@
           "abbr": "PUN",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
           "rank": 6,
-          "pj": 17,
+          "pj": 18,
           "g": 6,
           "e": 4,
-          "p": 7,
-          "gf": 19,
-          "gc": 24,
-          "dg": -5,
+          "p": 8,
+          "gf": 20,
+          "gc": 26,
+          "dg": -6,
           "pts": 22
         },
         {
@@ -281,13 +281,13 @@
           "abbr": "ISC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
           "rank": 7,
-          "pj": 17,
+          "pj": 18,
           "g": 5,
           "e": 5,
-          "p": 7,
-          "gf": 21,
-          "gc": 29,
-          "dg": -8,
+          "p": 8,
+          "gf": 22,
+          "gc": 32,
+          "dg": -10,
           "pts": 20
         },
         {
@@ -329,19 +329,19 @@
           "abbr": "ZEL",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
           "rank": 10,
-          "pj": 17,
+          "pj": 18,
           "g": 2,
           "e": 5,
-          "p": 10,
+          "p": 11,
           "gf": 13,
-          "gc": 31,
-          "dg": -18,
+          "gc": 33,
+          "dg": -20,
           "pts": 11
         }
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-11-28T12:40:11.888Z",
+    "updatedAt": "2026-11-29T04:41:48.128Z",
     "stale": false
   },
   "playoffs": {
@@ -404,6 +404,186 @@
   "results": {
     "tournament": "Apertura",
     "matches": [
+      {
+        "id": "401876815",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio Carlos Ugalde Álvarez",
+        "home": {
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "1"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "29'",
+            "player": "Creichel Pérez",
+            "side": "away"
+          },
+          {
+            "minute": "71'",
+            "player": "Brian Martínez",
+            "side": "home"
+          }
+        ]
+      },
+      {
+        "id": "401876814",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "20'",
+            "player": "Alonso Hernández",
+            "side": "home"
+          },
+          {
+            "minute": "67'",
+            "player": "Diego Mesén",
+            "side": "home"
+          }
+        ]
+      },
+      {
+        "id": "401876886",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio Ricardo Saprissa",
+        "home": {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "score": "3"
+        },
+        "away": {
+          "id": "131790",
+          "name": "Inter de San Carlos",
+          "short": "San Carlos",
+          "abbr": "ISC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
+          "score": "1"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "14'",
+            "player": "Fidel Escobar",
+            "side": "home"
+          },
+          {
+            "minute": "32'",
+            "player": "Joel Campbell",
+            "side": "away",
+            "pen": true
+          },
+          {
+            "minute": "45'+4'",
+            "player": "Mariano Torres",
+            "side": "home"
+          },
+          {
+            "minute": "52'",
+            "player": "Kendall Waston",
+            "side": "home"
+          }
+        ]
+      },
+      {
+        "id": "401876812",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio Puente Piedra",
+        "home": {
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "7237",
+          "name": "Puntarenas FC",
+          "short": "Puntarenas",
+          "abbr": "PUN",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
+          "score": "1"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "21'",
+            "player": "Eduardo Pastrana",
+            "side": "home"
+          },
+          {
+            "minute": "63'",
+            "player": "Josimar Méndez",
+            "side": "home"
+          },
+          {
+            "minute": "89'",
+            "player": "Krisler Villalobos",
+            "side": "away"
+          }
+        ]
+      },
       {
         "id": "401876813",
         "date": "2026-11-28T02:00Z",
@@ -705,21 +885,105 @@
             "side": "home"
           }
         ]
-      },
+      }
+    ],
+    "all": [
       {
-        "id": "401876888",
-        "date": "2026-11-09T00:30Z",
+        "id": "401876815",
+        "date": "2026-11-29T01:00Z",
         "state": "post",
         "completed": true,
         "statusText": "FT",
-        "venue": "Estadio Carlos Alvarado",
+        "venue": "Estadio Carlos Ugalde Álvarez",
         "home": {
-          "id": "862",
-          "name": "Herediano",
-          "short": "Herediano",
-          "abbr": "HER",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/862.png",
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
           "score": "1"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "1"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "29'",
+            "player": "Creichel Pérez",
+            "side": "away"
+          },
+          {
+            "minute": "71'",
+            "player": "Brian Martínez",
+            "side": "home"
+          }
+        ]
+      },
+      {
+        "id": "401876814",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "20'",
+            "player": "Alonso Hernández",
+            "side": "home"
+          },
+          {
+            "minute": "67'",
+            "player": "Diego Mesén",
+            "side": "home"
+          }
+        ]
+      },
+      {
+        "id": "401876886",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio Ricardo Saprissa",
+        "home": {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "score": "3"
         },
         "away": {
           "id": "131790",
@@ -733,33 +997,44 @@
         "stage": "regular",
         "leg": null,
         "seriesWinner": null,
-        "round": 16,
+        "round": 18,
         "goals": [
           {
-            "minute": "18'",
-            "player": "Keyner Brown",
+            "minute": "14'",
+            "player": "Fidel Escobar",
             "side": "home"
           },
           {
-            "minute": "64'",
-            "player": "Randy Vega",
-            "side": "away"
+            "minute": "32'",
+            "player": "Joel Campbell",
+            "side": "away",
+            "pen": true
+          },
+          {
+            "minute": "45'+4'",
+            "player": "Mariano Torres",
+            "side": "home"
+          },
+          {
+            "minute": "52'",
+            "player": "Kendall Waston",
+            "side": "home"
           }
         ]
       },
       {
-        "id": "401876821",
-        "date": "2026-11-08T22:00Z",
+        "id": "401876812",
+        "date": "2026-11-29T01:00Z",
         "state": "post",
         "completed": true,
         "statusText": "FT",
-        "venue": "Estadio Ricardo Saprissa",
+        "venue": "Estadio Puente Piedra",
         "home": {
-          "id": "858",
-          "name": "Saprissa",
-          "short": "Saprissa",
-          "abbr": "SAP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "2"
         },
         "away": {
@@ -774,129 +1049,25 @@
         "stage": "regular",
         "leg": null,
         "seriesWinner": null,
-        "round": 16,
+        "round": 18,
         "goals": [
           {
-            "minute": "48'",
-            "player": "Gerson Torres",
+            "minute": "21'",
+            "player": "Eduardo Pastrana",
             "side": "home"
           },
           {
-            "minute": "59'",
-            "player": "Dariel Castrillo",
-            "side": "away"
-          },
-          {
-            "minute": "87'",
-            "player": "David Guzmán",
-            "side": "home"
-          }
-        ]
-      },
-      {
-        "id": "401876822",
-        "date": "2026-11-08T17:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
-        "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "score": "4"
-        },
-        "away": {
-          "id": "132447",
-          "name": "Escorpiones Belén",
-          "short": "Belén",
-          "abbr": "BEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132447.png",
-          "score": "2"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 16,
-        "goals": [
-          {
-            "minute": "13'",
-            "player": "Manuel Morán",
+            "minute": "63'",
+            "player": "Josimar Méndez",
             "side": "home"
           },
           {
-            "minute": "20'",
-            "player": "Alonso Hernández",
-            "side": "home"
-          },
-          {
-            "minute": "23'",
-            "player": "Alonso Hernández",
-            "side": "home"
-          },
-          {
-            "minute": "73'",
-            "player": "Danilo Pimpinati",
-            "side": "away"
-          },
-          {
-            "minute": "77'",
-            "player": "Mauricio Villalobos",
-            "side": "home"
-          },
-          {
-            "minute": "90'+3'",
-            "player": "Danilo Pimpinati",
+            "minute": "89'",
+            "player": "Krisler Villalobos",
             "side": "away"
           }
         ]
       },
-      {
-        "id": "401876820",
-        "date": "2026-11-08T02:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Alejandro Morera Soto",
-        "home": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "2"
-        },
-        "away": {
-          "id": "20705",
-          "name": "Sporting San José",
-          "short": "Spr. San José",
-          "abbr": "SSJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 16,
-        "goals": [
-          {
-            "minute": "57'",
-            "player": "Kenyel Michel",
-            "side": "home"
-          },
-          {
-            "minute": "88'",
-            "player": "Ángel Zaldívar",
-            "side": "home"
-          }
-        ]
-      }
-    ],
-    "all": [
       {
         "id": "401876813",
         "date": "2026-11-28T02:00Z",
@@ -4790,15 +4961,15 @@
         "G",
         "G",
         "G",
-        "E",
-        "P"
+        "G",
+        "E"
       ],
       "859": [
         "E",
         "E",
+        "E",
         "G",
-        "P",
-        "G"
+        "P"
       ],
       "862": [
         "G",
@@ -4808,45 +4979,45 @@
         "P"
       ],
       "2057": [
+        "E",
         "P",
         "G",
         "G",
-        "E",
-        "G"
+        "E"
       ],
       "7234": [
         "P",
-        "E",
         "P",
         "E",
-        "P"
+        "P",
+        "E"
       ],
       "7237": [
+        "P",
         "G",
         "P",
         "P",
-        "E",
-        "G"
+        "E"
       ],
       "7239": [
         "G",
         "G",
-        "E",
         "G",
-        "P"
+        "E",
+        "G"
       ],
       "20705": [
         "G",
-        "P",
         "G",
+        "P",
         "G",
         "G"
       ],
       "131790": [
         "P",
-        "E",
-        "E",
         "P",
+        "E",
+        "E",
         "P"
       ],
       "132447": [
@@ -4858,8 +5029,8 @@
       ]
     },
     "stats": {
-      "matches": 86,
-      "goals": 243,
+      "matches": 90,
+      "goals": 254,
       "biggest": {
         "id": "401876842",
         "date": "2026-10-16T02:00Z",
@@ -4922,259 +5093,25 @@
         ]
       }
     },
-    "updatedAt": "2026-11-28T12:40:12.715Z",
+    "updatedAt": "2026-11-29T04:41:49.323Z",
     "stale": false
   },
   "upcoming": {
-    "matches": [
-      {
-        "id": "401876815",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio Carlos Ugalde Álvarez",
-        "home": {
-          "id": "859",
-          "name": "AD San Carlos",
-          "short": "San Carlos",
-          "abbr": "ADSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      },
-      {
-        "id": "401876814",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
-        "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "7234",
-          "name": "Pérez Zeledón",
-          "short": "Pérez Zeledón",
-          "abbr": "ZEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      },
-      {
-        "id": "401876886",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio Ricardo Saprissa",
-        "home": {
-          "id": "858",
-          "name": "Saprissa",
-          "short": "Saprissa",
-          "abbr": "SAP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "131790",
-          "name": "Inter de San Carlos",
-          "short": "San Carlos",
-          "abbr": "ISC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      },
-      {
-        "id": "401876812",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio Puente Piedra",
-        "home": {
-          "id": "20705",
-          "name": "Sporting San José",
-          "short": "Spr. San José",
-          "abbr": "SSJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "7237",
-          "name": "Puntarenas FC",
-          "short": "Puntarenas",
-          "abbr": "PUN",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      }
-    ],
-    "all": [
-      {
-        "id": "401876815",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio Carlos Ugalde Álvarez",
-        "home": {
-          "id": "859",
-          "name": "AD San Carlos",
-          "short": "San Carlos",
-          "abbr": "ADSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      },
-      {
-        "id": "401876814",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
-        "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "7234",
-          "name": "Pérez Zeledón",
-          "short": "Pérez Zeledón",
-          "abbr": "ZEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      },
-      {
-        "id": "401876886",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio Ricardo Saprissa",
-        "home": {
-          "id": "858",
-          "name": "Saprissa",
-          "short": "Saprissa",
-          "abbr": "SAP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "131790",
-          "name": "Inter de San Carlos",
-          "short": "San Carlos",
-          "abbr": "ISC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      },
-      {
-        "id": "401876812",
-        "date": "2026-11-29T01:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio Puente Piedra",
-        "home": {
-          "id": "20705",
-          "name": "Sporting San José",
-          "short": "Spr. San José",
-          "abbr": "SSJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "7237",
-          "name": "Puntarenas FC",
-          "short": "Puntarenas",
-          "abbr": "PUN",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18
-      }
-    ],
-    "updatedAt": "2026-11-28T12:40:12.500Z",
+    "matches": [],
+    "all": [],
+    "updatedAt": "2026-11-29T04:41:48.999Z",
     "stale": false
   },
   "scorers": {
-    "matchesCounted": 86,
-    "goalsCounted": 240,
+    "matchesCounted": 90,
+    "goalsCounted": 251,
     "corrections": 4,
     "rows": [
       {
         "playerId": "185890",
         "player": "Alonso Hernández",
         "team": "Cartaginés",
-        "goals": 9,
+        "goals": 10,
         "penalties": 0
       },
       {
@@ -5190,6 +5127,13 @@
         "team": "Alajuelense",
         "goals": 7,
         "penalties": 1
+      },
+      {
+        "playerId": "166669",
+        "player": "Joel Campbell",
+        "team": "Inter de San Carlos",
+        "goals": 7,
+        "penalties": 5
       },
       {
         "playerId": "407914",
@@ -5220,11 +5164,11 @@
         "penalties": 0
       },
       {
-        "playerId": "166669",
-        "player": "Joel Campbell",
-        "team": "Inter de San Carlos",
+        "playerId": "253612",
+        "player": "Brian Martínez",
+        "team": "AD San Carlos",
         "goals": 6,
-        "penalties": 4
+        "penalties": 1
       },
       {
         "playerId": "3100022",
@@ -5253,13 +5197,6 @@
         "team": "AD San Carlos",
         "goals": 5,
         "penalties": 0
-      },
-      {
-        "playerId": "253612",
-        "player": "Brian Martínez",
-        "team": "AD San Carlos",
-        "goals": 5,
-        "penalties": 1
       }
     ],
     "all": [
@@ -5267,7 +5204,7 @@
         "playerId": "185890",
         "player": "Alonso Hernández",
         "team": "Cartaginés",
-        "goals": 9,
+        "goals": 10,
         "penalties": 0
       },
       {
@@ -5283,6 +5220,13 @@
         "team": "Alajuelense",
         "goals": 7,
         "penalties": 1
+      },
+      {
+        "playerId": "166669",
+        "player": "Joel Campbell",
+        "team": "Inter de San Carlos",
+        "goals": 7,
+        "penalties": 5
       },
       {
         "playerId": "407914",
@@ -5313,11 +5257,11 @@
         "penalties": 0
       },
       {
-        "playerId": "166669",
-        "player": "Joel Campbell",
-        "team": "Inter de San Carlos",
+        "playerId": "253612",
+        "player": "Brian Martínez",
+        "team": "AD San Carlos",
         "goals": 6,
-        "penalties": 4
+        "penalties": 1
       },
       {
         "playerId": "3100022",
@@ -5346,13 +5290,6 @@
         "team": "AD San Carlos",
         "goals": 5,
         "penalties": 0
-      },
-      {
-        "playerId": "253612",
-        "player": "Brian Martínez",
-        "team": "AD San Carlos",
-        "goals": 5,
-        "penalties": 1
       },
       {
         "playerId": "175969",
@@ -5372,6 +5309,13 @@
         "playerId": "153727",
         "player": "Érick Torres",
         "team": "Inter de San Carlos",
+        "goals": 4,
+        "penalties": 0
+      },
+      {
+        "playerId": "324450",
+        "player": "Josimar Méndez",
+        "team": "Sporting San José",
         "goals": 4,
         "penalties": 0
       },
@@ -5432,13 +5376,6 @@
         "penalties": 0
       },
       {
-        "playerId": "324450",
-        "player": "Josimar Méndez",
-        "team": "Sporting San José",
-        "goals": 3,
-        "penalties": 0
-      },
-      {
         "playerId": "141888",
         "player": "Gerson Torres",
         "team": "Saprissa",
@@ -5470,6 +5407,13 @@
         "playerId": "280546",
         "player": "José González",
         "team": "Cartaginés",
+        "goals": 3,
+        "penalties": 1
+      },
+      {
+        "playerId": "35147",
+        "player": "Mariano Torres",
+        "team": "Saprissa",
         "goals": 3,
         "penalties": 1
       },
@@ -5523,9 +5467,23 @@
         "penalties": 0
       },
       {
+        "playerId": "228454",
+        "player": "Diego Mesén",
+        "team": "Cartaginés",
+        "goals": 2,
+        "penalties": 0
+      },
+      {
         "playerId": "276951",
         "player": "Douglas López",
         "team": "Cartaginés",
+        "goals": 2,
+        "penalties": 0
+      },
+      {
+        "playerId": "276664",
+        "player": "Eduardo Pastrana",
+        "team": "Sporting San José",
         "goals": 2,
         "penalties": 0
       },
@@ -5540,6 +5498,13 @@
         "playerId": "81856",
         "player": "José Pinto",
         "team": "Sporting San José",
+        "goals": 2,
+        "penalties": 0
+      },
+      {
+        "playerId": "132937",
+        "player": "Kendall Waston",
+        "team": "Saprissa",
         "goals": 2,
         "penalties": 0
       },
@@ -5607,13 +5572,6 @@
         "penalties": 0
       },
       {
-        "playerId": "35147",
-        "player": "Mariano Torres",
-        "team": "Saprissa",
-        "goals": 2,
-        "penalties": 1
-      },
-      {
         "playerId": "228457",
         "player": "Roberto Córdoba",
         "team": "AD San Carlos",
@@ -5677,6 +5635,13 @@
         "penalties": 0
       },
       {
+        "playerId": "360069",
+        "player": "Creichel Pérez",
+        "team": "Alajuelense",
+        "goals": 1,
+        "penalties": 0
+      },
+      {
         "playerId": "265899",
         "player": "Christian Muñoz",
         "team": "Escorpiones Belén",
@@ -5694,20 +5659,6 @@
         "playerId": "97888",
         "player": "David Guzmán",
         "team": "Saprissa",
-        "goals": 1,
-        "penalties": 0
-      },
-      {
-        "playerId": "228454",
-        "player": "Diego Mesén",
-        "team": "Cartaginés",
-        "goals": 1,
-        "penalties": 0
-      },
-      {
-        "playerId": "276664",
-        "player": "Eduardo Pastrana",
-        "team": "Sporting San José",
         "goals": 1,
         "penalties": 0
       },
@@ -5735,6 +5686,13 @@
       {
         "playerId": "404050",
         "player": "Fabricio Urbina",
+        "team": "Saprissa",
+        "goals": 1,
+        "penalties": 0
+      },
+      {
+        "playerId": "216418",
+        "player": "Fidel Escobar",
         "team": "Saprissa",
         "goals": 1,
         "penalties": 0
@@ -5845,9 +5803,9 @@
         "penalties": 0
       },
       {
-        "playerId": "132937",
-        "player": "Kendall Waston",
-        "team": "Saprissa",
+        "playerId": "3097966",
+        "player": "Krisler Villalobos",
+        "team": "Puntarenas FC",
         "goals": 1,
         "penalties": 0
       },
@@ -5978,7 +5936,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-11-28T12:40:12.787Z",
+    "updatedAt": "2026-11-29T04:41:49.464Z",
     "stale": false
   },
   "assists": {
@@ -6134,7 +6092,7 @@
             "age": 38,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 1,
+            "goals": 2,
             "penalties": 0,
             "assists": 1
           },
@@ -6194,7 +6152,7 @@
             "age": 31,
             "country": "Panamá",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
-            "goals": 0,
+            "goals": 1,
             "penalties": 0,
             "assists": 0
           },
@@ -6295,7 +6253,7 @@
             "age": 39,
             "country": "Argentina",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-            "goals": 2,
+            "goals": 3,
             "penalties": 1,
             "assists": 3
           },
@@ -6591,7 +6549,7 @@
             "age": 27,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 1,
+            "goals": 2,
             "penalties": 0,
             "assists": 0
           },
@@ -6793,7 +6751,7 @@
             "age": 32,
             "country": "Estados Unidos",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-            "goals": 9,
+            "goals": 10,
             "penalties": 0,
             "assists": 0
           },
@@ -6956,7 +6914,7 @@
             "age": 26,
             "country": "México",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-            "goals": 1,
+            "goals": 2,
             "penalties": 0,
             "assists": 1
           },
@@ -7112,7 +7070,7 @@
             "age": 25,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 3,
+            "goals": 4,
             "penalties": 0,
             "assists": 1
           },
@@ -7428,7 +7386,7 @@
             "age": 22,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 0,
+            "goals": 1,
             "penalties": 0,
             "assists": 3
           },
@@ -7795,7 +7753,7 @@
             "age": 30,
             "country": "México",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-            "goals": 5,
+            "goals": 6,
             "penalties": 1,
             "assists": 0
           },
@@ -7960,7 +7918,7 @@
             "age": 30,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 0,
+            "goals": 1,
             "penalties": 0,
             "assists": 0
           },
@@ -8489,8 +8447,8 @@
             "age": 34,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 6,
-            "penalties": 4,
+            "goals": 7,
+            "penalties": 5,
             "assists": 3
           },
           {
@@ -9853,7 +9811,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-28T12:40:12.985Z",
+    "updatedAt": "2026-11-29T04:41:49.799Z",
     "stale": false
   },
   "coaches": {

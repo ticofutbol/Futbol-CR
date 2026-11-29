@@ -1,4 +1,27 @@
 {
+  "401876812": [
+    {
+      "minute": "21'",
+      "playerId": "276664",
+      "player": "Eduardo Pastrana",
+      "team": "Sporting San José",
+      "type": "Goal"
+    },
+    {
+      "minute": "63'",
+      "playerId": "324450",
+      "player": "Erson Méndez",
+      "team": "Sporting San José",
+      "type": "Goal"
+    },
+    {
+      "minute": "89'",
+      "playerId": "3097966",
+      "player": "Krisler Jesús Villalobos Chavarría",
+      "team": "Puntarenas FC",
+      "type": "Goal"
+    }
+  ],
   "401876813": [
     {
       "minute": "45'+2'",
@@ -19,6 +42,38 @@
       "playerId": "381345",
       "player": "Fernando Lesme",
       "team": "Herediano",
+      "type": "Goal"
+    }
+  ],
+  "401876814": [
+    {
+      "minute": "20'",
+      "playerId": "185890",
+      "player": "Alonso Hernández",
+      "team": "Cartaginés",
+      "type": "Goal"
+    },
+    {
+      "minute": "67'",
+      "playerId": "228454",
+      "player": "Diego Mesén",
+      "team": "Cartaginés",
+      "type": "Goal"
+    }
+  ],
+  "401876815": [
+    {
+      "minute": "29'",
+      "playerId": "360069",
+      "player": "Creichel Pérez",
+      "team": "Alajuelense",
+      "type": "Goal"
+    },
+    {
+      "minute": "71'",
+      "playerId": "253612",
+      "player": "Brian Martínez",
+      "team": "AD San Carlos",
       "type": "Goal"
     }
   ],
@@ -1508,6 +1563,36 @@
       "player": "Joel Campbell",
       "team": "Inter de San Carlos",
       "type": "Penalty - Scored"
+    }
+  ],
+  "401876886": [
+    {
+      "minute": "14'",
+      "playerId": "216418",
+      "player": "Fidel Escobar",
+      "team": "Saprissa",
+      "type": "Goal"
+    },
+    {
+      "minute": "32'",
+      "playerId": "166669",
+      "player": "Joel Campbell",
+      "team": "Inter de San Carlos",
+      "type": "Penalty - Scored"
+    },
+    {
+      "minute": "45'+4'",
+      "playerId": "35147",
+      "player": "Mariano Torres",
+      "team": "Saprissa",
+      "type": "Goal"
+    },
+    {
+      "minute": "52'",
+      "playerId": "132937",
+      "player": "Kendall Waston",
+      "team": "Saprissa",
+      "type": "Goal"
     }
   ],
   "401876887": [
