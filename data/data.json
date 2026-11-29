@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-11-29T04:41:49.805Z",
-  "lastSuccessAt": "2026-11-29T04:41:49.805Z",
+  "generatedAt": "2026-11-29T19:36:24.242Z",
+  "lastSuccessAt": "2026-11-29T19:36:24.242Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-11-29T04:41:48.128Z",
+    "updatedAt": "2026-11-29T19:36:19.108Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-11-29T04:41:48.128Z",
+    "updatedAt": "2026-11-29T19:36:19.108Z",
     "stale": false
   },
   "playoffs": {
@@ -405,88 +405,6 @@
     "tournament": "Apertura",
     "matches": [
       {
-        "id": "401876815",
-        "date": "2026-11-29T01:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio Carlos Ugalde Álvarez",
-        "home": {
-          "id": "859",
-          "name": "AD San Carlos",
-          "short": "San Carlos",
-          "abbr": "ADSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
-          "score": "1"
-        },
-        "away": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "1"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18,
-        "goals": [
-          {
-            "minute": "29'",
-            "player": "Creichel Pérez",
-            "side": "away"
-          },
-          {
-            "minute": "71'",
-            "player": "Brian Martínez",
-            "side": "home"
-          }
-        ]
-      },
-      {
-        "id": "401876814",
-        "date": "2026-11-29T01:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
-        "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "score": "2"
-        },
-        "away": {
-          "id": "7234",
-          "name": "Pérez Zeledón",
-          "short": "Pérez Zeledón",
-          "abbr": "ZEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18,
-        "goals": [
-          {
-            "minute": "20'",
-            "player": "Alonso Hernández",
-            "side": "home"
-          },
-          {
-            "minute": "67'",
-            "player": "Diego Mesén",
-            "side": "home"
-          }
-        ]
-      },
-      {
         "id": "401876886",
         "date": "2026-11-29T01:00Z",
         "state": "post",
@@ -539,6 +457,47 @@
         ]
       },
       {
+        "id": "401876814",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "20'",
+            "player": "Alonso Hernández",
+            "side": "home"
+          },
+          {
+            "minute": "67'",
+            "player": "Diego Mesén",
+            "side": "home"
+          }
+        ]
+      },
+      {
         "id": "401876812",
         "date": "2026-11-29T01:00Z",
         "state": "post",
@@ -581,6 +540,47 @@
             "minute": "89'",
             "player": "Krisler Villalobos",
             "side": "away"
+          }
+        ]
+      },
+      {
+        "id": "401876815",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio Carlos Ugalde Álvarez",
+        "home": {
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "1"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "29'",
+            "player": "Creichel Pérez",
+            "side": "away"
+          },
+          {
+            "minute": "71'",
+            "player": "Brian Martínez",
+            "side": "home"
           }
         ]
       },
@@ -889,88 +889,6 @@
     ],
     "all": [
       {
-        "id": "401876815",
-        "date": "2026-11-29T01:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio Carlos Ugalde Álvarez",
-        "home": {
-          "id": "859",
-          "name": "AD San Carlos",
-          "short": "San Carlos",
-          "abbr": "ADSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
-          "score": "1"
-        },
-        "away": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "1"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18,
-        "goals": [
-          {
-            "minute": "29'",
-            "player": "Creichel Pérez",
-            "side": "away"
-          },
-          {
-            "minute": "71'",
-            "player": "Brian Martínez",
-            "side": "home"
-          }
-        ]
-      },
-      {
-        "id": "401876814",
-        "date": "2026-11-29T01:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
-        "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "score": "2"
-        },
-        "away": {
-          "id": "7234",
-          "name": "Pérez Zeledón",
-          "short": "Pérez Zeledón",
-          "abbr": "ZEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18,
-        "goals": [
-          {
-            "minute": "20'",
-            "player": "Alonso Hernández",
-            "side": "home"
-          },
-          {
-            "minute": "67'",
-            "player": "Diego Mesén",
-            "side": "home"
-          }
-        ]
-      },
-      {
         "id": "401876886",
         "date": "2026-11-29T01:00Z",
         "state": "post",
@@ -1023,6 +941,47 @@
         ]
       },
       {
+        "id": "401876814",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "2"
+        },
+        "away": {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "20'",
+            "player": "Alonso Hernández",
+            "side": "home"
+          },
+          {
+            "minute": "67'",
+            "player": "Diego Mesén",
+            "side": "home"
+          }
+        ]
+      },
+      {
         "id": "401876812",
         "date": "2026-11-29T01:00Z",
         "state": "post",
@@ -1065,6 +1024,47 @@
             "minute": "89'",
             "player": "Krisler Villalobos",
             "side": "away"
+          }
+        ]
+      },
+      {
+        "id": "401876815",
+        "date": "2026-11-29T01:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio Carlos Ugalde Álvarez",
+        "home": {
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "1"
+        },
+        "tournament": "Apertura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null,
+        "round": 18,
+        "goals": [
+          {
+            "minute": "29'",
+            "player": "Creichel Pérez",
+            "side": "away"
+          },
+          {
+            "minute": "71'",
+            "player": "Brian Martínez",
+            "side": "home"
           }
         ]
       },
@@ -5093,13 +5093,13 @@
         ]
       }
     },
-    "updatedAt": "2026-11-29T04:41:49.323Z",
+    "updatedAt": "2026-11-29T19:36:22.640Z",
     "stale": false
   },
   "upcoming": {
     "matches": [],
     "all": [],
-    "updatedAt": "2026-11-29T04:41:48.999Z",
+    "updatedAt": "2026-11-29T19:36:20.723Z",
     "stale": false
   },
   "scorers": {
@@ -5936,7 +5936,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-11-29T04:41:49.464Z",
+    "updatedAt": "2026-11-29T19:36:22.992Z",
     "stale": false
   },
   "assists": {
@@ -9811,7 +9811,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-29T04:41:49.799Z",
+    "updatedAt": "2026-11-29T19:36:24.237Z",
     "stale": false
   },
   "coaches": {
