@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-01T00:28:02.013Z",
-  "lastSuccessAt": "2026-12-01T00:28:02.013Z",
+  "generatedAt": "2026-12-02T09:33:56.582Z",
+  "lastSuccessAt": "2026-12-02T09:33:56.582Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-01T00:28:00.942Z",
+    "updatedAt": "2026-12-02T09:33:55.514Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-01T00:28:00.942Z",
+    "updatedAt": "2026-12-02T09:33:55.514Z",
     "stale": false
   },
   "playoffs": {
@@ -420,7 +420,7 @@
         "legs": [
           {
             "id": "401915249",
-            "date": "2026-12-11T01:00Z",
+            "date": "2026-12-11T02:00Z",
             "state": "pre",
             "completed": false,
             "leg": 1,
@@ -5139,7 +5139,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-01T00:28:01.666Z",
+    "updatedAt": "2026-12-02T09:33:56.432Z",
     "stale": false
   },
   "upcoming": {
@@ -5174,7 +5174,7 @@
       },
       {
         "id": "401915249",
-        "date": "2026-12-11T01:00Z",
+        "date": "2026-12-11T02:00Z",
         "state": "pre",
         "completed": false,
         "statusText": "Scheduled",
@@ -5288,7 +5288,7 @@
       },
       {
         "id": "401915249",
-        "date": "2026-12-11T01:00Z",
+        "date": "2026-12-11T02:00Z",
         "state": "pre",
         "completed": false,
         "statusText": "Scheduled",
@@ -5371,7 +5371,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-01T00:28:01.486Z",
+    "updatedAt": "2026-12-02T09:33:56.208Z",
     "stale": false
   },
   "scorers": {
@@ -6208,7 +6208,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-01T00:28:01.670Z",
+    "updatedAt": "2026-12-02T09:33:56.435Z",
     "stale": false
   },
   "assists": {
@@ -10061,7 +10061,7 @@
             "jersey": "90",
             "name": "José Pablo Córdoba",
             "position": "F",
-            "age": 25,
+            "age": 27,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10069,7 +10069,7 @@
             "assists": 0
           },
           {
-            "id": "282477",
+            "id": "tm-nicolas-morinigo",
             "jersey": null,
             "name": "Nicolás Morínigo",
             "position": "F",
@@ -10078,12 +10078,13 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           }
         ]
       }
     ],
-    "updatedAt": "2026-12-01T00:28:02.008Z",
+    "updatedAt": "2026-12-02T09:33:56.576Z",
     "stale": false
   },
   "coaches": {
