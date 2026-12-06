@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-05T19:36:18.901Z",
-  "lastSuccessAt": "2026-12-05T19:36:18.901Z",
+  "generatedAt": "2026-12-06T19:33:09.888Z",
+  "lastSuccessAt": "2026-12-06T19:33:09.888Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-05T19:36:17.871Z",
+    "updatedAt": "2026-12-06T19:33:07.413Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-05T19:36:17.871Z",
+    "updatedAt": "2026-12-06T19:33:07.413Z",
     "stale": false
   },
   "playoffs": {
@@ -5139,7 +5139,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-05T19:36:18.715Z",
+    "updatedAt": "2026-12-06T19:33:09.546Z",
     "stale": false
   },
   "upcoming": {
@@ -5651,7 +5651,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-05T19:36:18.493Z",
+    "updatedAt": "2026-12-06T19:33:08.812Z",
     "stale": false
   },
   "scorers": {
@@ -6488,7 +6488,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-05T19:36:18.719Z",
+    "updatedAt": "2026-12-06T19:33:09.549Z",
     "stale": false
   },
   "assists": {
@@ -7983,7 +7983,7 @@
             "jersey": "11",
             "name": "Luis Díaz",
             "position": "F",
-            "age": 27,
+            "age": 28,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10364,7 +10364,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-05T19:36:18.894Z",
+    "updatedAt": "2026-12-06T19:33:09.884Z",
     "stale": false
   },
   "coaches": {
