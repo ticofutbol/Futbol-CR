@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-06T19:33:09.888Z",
-  "lastSuccessAt": "2026-12-06T19:33:09.888Z",
+  "generatedAt": "2026-12-08T00:51:42.248Z",
+  "lastSuccessAt": "2026-12-08T00:51:42.248Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-06T19:33:07.413Z",
+    "updatedAt": "2026-12-08T00:51:40.030Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-06T19:33:07.413Z",
+    "updatedAt": "2026-12-08T00:51:40.030Z",
     "stale": false
   },
   "playoffs": {
@@ -5139,7 +5139,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-06T19:33:09.546Z",
+    "updatedAt": "2026-12-08T00:51:41.884Z",
     "stale": false
   },
   "upcoming": {
@@ -5262,7 +5262,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Alejandro Morera Soto",
         "home": {
           "id": "2057",
           "name": "Alajuelense",
@@ -5290,7 +5290,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
         "home": {
           "id": "7239",
           "name": "Cartaginés",
@@ -5318,7 +5318,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio Carlos Ugalde Álvarez",
         "home": {
           "id": "131790",
           "name": "Inter de San Carlos",
@@ -5346,7 +5346,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio Lito Pérez",
         "home": {
           "id": "7237",
           "name": "Puntarenas FC",
@@ -5374,7 +5374,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio Ricardo Saprissa",
         "home": {
           "id": "858",
           "name": "Saprissa",
@@ -5516,7 +5516,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Alejandro Morera Soto",
         "home": {
           "id": "2057",
           "name": "Alajuelense",
@@ -5544,7 +5544,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
         "home": {
           "id": "7239",
           "name": "Cartaginés",
@@ -5572,7 +5572,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio Carlos Ugalde Álvarez",
         "home": {
           "id": "131790",
           "name": "Inter de San Carlos",
@@ -5600,7 +5600,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio Lito Pérez",
         "home": {
           "id": "7237",
           "name": "Puntarenas FC",
@@ -5628,7 +5628,7 @@
         "state": "pre",
         "completed": false,
         "statusText": "TBD",
-        "venue": null,
+        "venue": "Estadio Ricardo Saprissa",
         "home": {
           "id": "858",
           "name": "Saprissa",
@@ -5651,7 +5651,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-06T19:33:08.812Z",
+    "updatedAt": "2026-12-08T00:51:41.379Z",
     "stale": false
   },
   "scorers": {
@@ -6488,7 +6488,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-06T19:33:09.549Z",
+    "updatedAt": "2026-12-08T00:51:41.887Z",
     "stale": false
   },
   "assists": {
@@ -10341,7 +10341,7 @@
             "jersey": "90",
             "name": "José Pablo Córdoba",
             "position": "F",
-            "age": 27,
+            "age": 25,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10364,7 +10364,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-06T19:33:09.884Z",
+    "updatedAt": "2026-12-08T00:51:42.245Z",
     "stale": false
   },
   "coaches": {
