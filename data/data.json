@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-10T01:49:34.261Z",
-  "lastSuccessAt": "2026-12-10T01:49:34.261Z",
+  "generatedAt": "2026-12-10T06:32:51.110Z",
+  "lastSuccessAt": "2026-12-10T06:32:51.110Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-10T01:49:32.637Z",
+    "updatedAt": "2026-12-10T06:32:48.438Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-10T01:49:32.637Z",
+    "updatedAt": "2026-12-10T06:32:48.438Z",
     "stale": false
   },
   "playoffs": {
@@ -366,19 +366,19 @@
             "abbr": "ALA",
             "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
             "seed": 4,
-            "aggregate": 0
+            "aggregate": 1
           }
         ],
         "legs": [
           {
             "id": "401915251",
             "date": "2026-12-10T02:00Z",
-            "state": "pre",
-            "completed": false,
+            "state": "post",
+            "completed": true,
             "leg": 1,
             "home": "2057",
             "away": "858",
-            "homeScore": "0",
+            "homeScore": "1",
             "awayScore": "0"
           },
           {
@@ -450,6 +450,41 @@
   "results": {
     "tournament": "Apertura",
     "matches": [
+      {
+        "id": "401915251",
+        "date": "2026-12-10T02:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Alejandro Morera Soto",
+        "home": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "semifinal",
+        "leg": 1,
+        "seriesWinner": null,
+        "goals": [
+          {
+            "minute": "72'",
+            "player": "Kenyel Michel",
+            "side": "home"
+          }
+        ]
+      },
       {
         "id": "401876886",
         "date": "2026-11-29T01:00Z",
@@ -879,61 +914,44 @@
             "side": "home"
           }
         ]
-      },
-      {
-        "id": "401876818",
-        "date": "2026-11-21T02:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio Rafael Bolaños",
-        "home": {
-          "id": "132447",
-          "name": "Escorpiones Belén",
-          "short": "Belén",
-          "abbr": "BEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132447.png",
-          "score": "2"
-        },
-        "away": {
-          "id": "859",
-          "name": "AD San Carlos",
-          "short": "San Carlos",
-          "abbr": "ADSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
-          "score": "2"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 17,
-        "goals": [
-          {
-            "minute": "17'",
-            "player": "Raúl Vidal",
-            "side": "away"
-          },
-          {
-            "minute": "35'",
-            "player": "Raúl Vidal",
-            "side": "away"
-          },
-          {
-            "minute": "51'",
-            "player": "Roberto Córdoba",
-            "side": "home",
-            "og": true
-          },
-          {
-            "minute": "83'",
-            "player": "Greivin Fonseca",
-            "side": "home"
-          }
-        ]
       }
     ],
     "all": [
+      {
+        "id": "401915251",
+        "date": "2026-12-10T02:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Alejandro Morera Soto",
+        "home": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "1"
+        },
+        "away": {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "semifinal",
+        "leg": 1,
+        "seriesWinner": null,
+        "goals": [
+          {
+            "minute": "72'",
+            "player": "Kenyel Michel",
+            "side": "home"
+          }
+        ]
+      },
       {
         "id": "401876886",
         "date": "2026-11-29T01:00Z",
@@ -5004,11 +5022,11 @@
     ],
     "form": {
       "858": [
+        "P",
         "G",
         "G",
         "G",
-        "G",
-        "E"
+        "G"
       ],
       "859": [
         "E",
@@ -5025,11 +5043,11 @@
         "P"
       ],
       "2057": [
+        "G",
         "E",
         "P",
         "G",
-        "G",
-        "E"
+        "G"
       ],
       "7234": [
         "P",
@@ -5075,8 +5093,8 @@
       ]
     },
     "stats": {
-      "matches": 90,
-      "goals": 254,
+      "matches": 91,
+      "goals": 255,
       "biggest": {
         "id": "401876842",
         "date": "2026-10-16T02:00Z",
@@ -5139,39 +5157,11 @@
         ]
       }
     },
-    "updatedAt": "2026-12-10T01:49:34.008Z",
+    "updatedAt": "2026-12-10T06:32:50.706Z",
     "stale": false
   },
   "upcoming": {
     "matches": [
-      {
-        "id": "401915251",
-        "date": "2026-12-10T02:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Alejandro Morera Soto",
-        "home": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "858",
-          "name": "Saprissa",
-          "short": "Saprissa",
-          "abbr": "SAP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "semifinal",
-        "leg": 1,
-        "seriesWinner": null
-      },
       {
         "id": "401915249",
         "date": "2026-12-11T02:00Z",
@@ -5399,34 +5389,6 @@
     ],
     "all": [
       {
-        "id": "401915251",
-        "date": "2026-12-10T02:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Alejandro Morera Soto",
-        "home": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "858",
-          "name": "Saprissa",
-          "short": "Saprissa",
-          "abbr": "SAP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "semifinal",
-        "leg": 1,
-        "seriesWinner": null
-      },
-      {
         "id": "401915249",
         "date": "2026-12-11T02:00Z",
         "state": "pre",
@@ -5651,12 +5613,12 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-10T01:49:33.632Z",
+    "updatedAt": "2026-12-10T06:32:50.207Z",
     "stale": false
   },
   "scorers": {
-    "matchesCounted": 90,
-    "goalsCounted": 251,
+    "matchesCounted": 91,
+    "goalsCounted": 252,
     "corrections": 4,
     "rows": [
       {
@@ -5670,7 +5632,7 @@
         "playerId": "352169",
         "player": "Kenyel Michel",
         "team": "Alajuelense",
-        "goals": 7,
+        "goals": 8,
         "penalties": 0
       },
       {
@@ -5763,7 +5725,7 @@
         "playerId": "352169",
         "player": "Kenyel Michel",
         "team": "Alajuelense",
-        "goals": 7,
+        "goals": 8,
         "penalties": 0
       },
       {
@@ -6488,7 +6450,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-10T01:49:34.011Z",
+    "updatedAt": "2026-12-10T06:32:50.861Z",
     "stale": false
   },
   "assists": {
@@ -8051,7 +8013,7 @@
             "age": 22,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 7,
+            "goals": 8,
             "penalties": 0,
             "assists": 1
           }
@@ -10364,7 +10326,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-10T01:49:34.256Z",
+    "updatedAt": "2026-12-10T06:32:51.107Z",
     "stale": false
   },
   "coaches": {

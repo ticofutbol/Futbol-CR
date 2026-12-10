@@ -1932,5 +1932,14 @@
       "team": "Inter de San Carlos",
       "type": "Penalty - Scored"
     }
+  ],
+  "401915251": [
+    {
+      "minute": "72'",
+      "playerId": "352169",
+      "player": "Kenyel Michel",
+      "team": "Alajuelense",
+      "type": "Goal"
+    }
   ]
 }
