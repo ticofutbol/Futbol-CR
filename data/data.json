@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-14T02:43:47.468Z",
-  "lastSuccessAt": "2026-12-14T02:43:47.468Z",
+  "generatedAt": "2026-12-15T08:58:59.927Z",
+  "lastSuccessAt": "2026-12-15T08:58:59.928Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-14T02:43:45.909Z",
+    "updatedAt": "2026-12-15T08:58:59.003Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-14T02:43:45.909Z",
+    "updatedAt": "2026-12-15T08:58:59.003Z",
     "stale": false
   },
   "playoffs": {
@@ -393,7 +393,7 @@
             "awayScore": "0"
           }
         ],
-        "winner": "2057"
+        "winner": null
       },
       {
         "stage": "semifinal",
@@ -441,7 +441,7 @@
             "awayScore": "0"
           }
         ],
-        "winner": "7239"
+        "winner": null
       }
     ],
     "final": {
@@ -523,7 +523,7 @@
         "tournament": "Apertura",
         "stage": "semifinal",
         "leg": 2,
-        "seriesWinner": "7239",
+        "seriesWinner": null,
         "goals": []
       },
       {
@@ -552,7 +552,7 @@
         "tournament": "Apertura",
         "stage": "semifinal",
         "leg": 2,
-        "seriesWinner": "2057",
+        "seriesWinner": null,
         "goals": [
           {
             "minute": "34'",
@@ -925,7 +925,7 @@
         "tournament": "Apertura",
         "stage": "semifinal",
         "leg": 2,
-        "seriesWinner": "7239",
+        "seriesWinner": null,
         "goals": []
       },
       {
@@ -954,7 +954,7 @@
         "tournament": "Apertura",
         "stage": "semifinal",
         "leg": 2,
-        "seriesWinner": "2057",
+        "seriesWinner": null,
         "goals": [
           {
             "minute": "34'",
@@ -5232,7 +5232,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-14T02:43:47.133Z",
+    "updatedAt": "2026-12-15T08:58:59.862Z",
     "stale": false
   },
   "upcoming": {
@@ -5856,7 +5856,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-14T02:43:46.726Z",
+    "updatedAt": "2026-12-15T08:58:59.762Z",
     "stale": false
   },
   "scorers": {
@@ -6700,7 +6700,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-14T02:43:47.315Z",
+    "updatedAt": "2026-12-15T08:58:59.865Z",
     "stale": false
   },
   "assists": {
@@ -8919,7 +8919,7 @@
             "jersey": "22",
             "name": "Dariel Castrillo",
             "position": "F",
-            "age": 24,
+            "age": 25,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 6,
@@ -9738,7 +9738,7 @@
             "jersey": null,
             "name": "Arturo Campos",
             "position": "F",
-            "age": 30,
+            "age": 31,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10576,7 +10576,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-14T02:43:47.464Z",
+    "updatedAt": "2026-12-15T08:58:59.923Z",
     "stale": false
   },
   "coaches": {
