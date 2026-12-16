@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-15T08:58:59.927Z",
-  "lastSuccessAt": "2026-12-15T08:58:59.928Z",
+  "generatedAt": "2026-12-16T05:17:18.768Z",
+  "lastSuccessAt": "2026-12-16T05:17:18.768Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-15T08:58:59.003Z",
+    "updatedAt": "2026-12-16T05:17:17.404Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-15T08:58:59.003Z",
+    "updatedAt": "2026-12-16T05:17:17.404Z",
     "stale": false
   },
   "playoffs": {
@@ -5232,7 +5232,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-15T08:58:59.862Z",
+    "updatedAt": "2026-12-16T05:17:18.649Z",
     "stale": false
   },
   "upcoming": {
@@ -5856,7 +5856,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-15T08:58:59.762Z",
+    "updatedAt": "2026-12-16T05:17:18.438Z",
     "stale": false
   },
   "scorers": {
@@ -6700,7 +6700,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-15T08:58:59.865Z",
+    "updatedAt": "2026-12-16T05:17:18.652Z",
     "stale": false
   },
   "assists": {
@@ -10553,7 +10553,7 @@
             "jersey": "90",
             "name": "José Pablo Córdoba",
             "position": "F",
-            "age": 25,
+            "age": 28,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10576,7 +10576,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-15T08:58:59.923Z",
+    "updatedAt": "2026-12-16T05:17:18.764Z",
     "stale": false
   },
   "coaches": {
