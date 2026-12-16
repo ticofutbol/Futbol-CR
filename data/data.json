@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-16T05:17:18.768Z",
-  "lastSuccessAt": "2026-12-16T05:17:18.768Z",
+  "generatedAt": "2026-12-16T20:28:16.332Z",
+  "lastSuccessAt": "2026-12-16T20:28:16.332Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-16T05:17:17.404Z",
+    "updatedAt": "2026-12-16T20:28:14.481Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-16T05:17:17.404Z",
+    "updatedAt": "2026-12-16T20:28:14.481Z",
     "stale": false
   },
   "playoffs": {
@@ -448,12 +448,12 @@
       "stage": "final",
       "teams": [
         {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "seed": 2,
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+          "seed": 3,
           "aggregate": 0
         },
         {
@@ -470,21 +470,21 @@
         {
           "id": "401915250",
           "date": "2026-12-17T02:00Z",
-          "state": "pre",
+          "state": "post",
           "completed": false,
           "leg": 1,
           "home": "2057",
-          "away": "7239",
+          "away": "20705",
           "homeScore": "0",
           "awayScore": "0"
         },
         {
           "id": "401915248",
           "date": "2026-12-20T02:00Z",
-          "state": "pre",
+          "state": "post",
           "completed": false,
           "leg": 2,
-          "home": "7239",
+          "home": "20705",
           "away": "2057",
           "homeScore": "0",
           "awayScore": "0"
@@ -5232,7 +5232,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-16T05:17:18.649Z",
+    "updatedAt": "2026-12-16T20:28:16.122Z",
     "stale": false
   },
   "upcoming": {
@@ -5240,9 +5240,9 @@
       {
         "id": "401915250",
         "date": "2026-12-17T02:00Z",
-        "state": "pre",
+        "state": "post",
         "completed": false,
-        "statusText": "Scheduled",
+        "statusText": "Postponed",
         "venue": "Alejandro Morera Soto",
         "home": {
           "id": "2057",
@@ -5253,11 +5253,11 @@
           "score": "0"
         },
         "away": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "0"
         },
         "tournament": "Apertura",
@@ -5268,16 +5268,16 @@
       {
         "id": "401915248",
         "date": "2026-12-20T02:00Z",
-        "state": "pre",
+        "state": "post",
         "completed": false,
-        "statusText": "Scheduled",
+        "statusText": "Postponed",
         "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
         "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "0"
         },
         "away": {
@@ -5522,9 +5522,9 @@
       {
         "id": "401915250",
         "date": "2026-12-17T02:00Z",
-        "state": "pre",
+        "state": "post",
         "completed": false,
-        "statusText": "Scheduled",
+        "statusText": "Postponed",
         "venue": "Alejandro Morera Soto",
         "home": {
           "id": "2057",
@@ -5535,11 +5535,11 @@
           "score": "0"
         },
         "away": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "0"
         },
         "tournament": "Apertura",
@@ -5550,16 +5550,16 @@
       {
         "id": "401915248",
         "date": "2026-12-20T02:00Z",
-        "state": "pre",
+        "state": "post",
         "completed": false,
-        "statusText": "Scheduled",
+        "statusText": "Postponed",
         "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
         "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "0"
         },
         "away": {
@@ -5856,7 +5856,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-16T05:17:18.438Z",
+    "updatedAt": "2026-12-16T20:28:15.660Z",
     "stale": false
   },
   "scorers": {
@@ -6700,7 +6700,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-16T05:17:18.652Z",
+    "updatedAt": "2026-12-16T20:28:16.125Z",
     "stale": false
   },
   "assists": {
@@ -10576,7 +10576,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-16T05:17:18.764Z",
+    "updatedAt": "2026-12-16T20:28:16.327Z",
     "stale": false
   },
   "coaches": {
