@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-18T16:58:33.194Z",
-  "lastSuccessAt": "2026-12-18T16:58:33.194Z",
+  "generatedAt": "2026-12-19T16:06:30.032Z",
+  "lastSuccessAt": "2026-12-19T16:06:30.032Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-18T16:58:32.211Z",
+    "updatedAt": "2026-12-19T16:06:28.017Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-18T16:58:32.211Z",
+    "updatedAt": "2026-12-19T16:06:28.017Z",
     "stale": false
   },
   "playoffs": {
@@ -5221,7 +5221,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-18T16:58:32.979Z",
+    "updatedAt": "2026-12-19T16:06:29.612Z",
     "stale": false
   },
   "upcoming": {
@@ -5957,7 +5957,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-18T16:58:32.773Z",
+    "updatedAt": "2026-12-19T16:06:29.036Z",
     "stale": false
   },
   "scorers": {
@@ -6801,7 +6801,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-18T16:58:32.982Z",
+    "updatedAt": "2026-12-19T16:06:29.616Z",
     "stale": false
   },
   "assists": {
@@ -10080,7 +10080,7 @@
             "jersey": "18",
             "name": "Ricardo Peña",
             "position": "M",
-            "age": 22,
+            "age": 34,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10677,7 +10677,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-18T16:58:33.190Z",
+    "updatedAt": "2026-12-19T16:06:30.026Z",
     "stale": false
   },
   "coaches": {
