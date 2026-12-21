@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-20T16:23:26.892Z",
-  "lastSuccessAt": "2026-12-20T16:23:26.892Z",
+  "generatedAt": "2026-12-21T20:29:13.829Z",
+  "lastSuccessAt": "2026-12-21T20:29:13.829Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-20T16:23:24.164Z",
+    "updatedAt": "2026-12-21T20:29:12.464Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-20T16:23:24.164Z",
+    "updatedAt": "2026-12-21T20:29:12.464Z",
     "stale": false
   },
   "playoffs": {
@@ -5185,7 +5185,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-20T16:23:26.583Z",
+    "updatedAt": "2026-12-21T20:29:13.587Z",
     "stale": false
   },
   "upcoming": {
@@ -5893,7 +5893,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-20T16:23:25.279Z",
+    "updatedAt": "2026-12-21T20:29:13.322Z",
     "stale": false
   },
   "scorers": {
@@ -6737,7 +6737,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-20T16:23:26.586Z",
+    "updatedAt": "2026-12-21T20:29:13.665Z",
     "stale": false
   },
   "assists": {
@@ -7892,7 +7892,7 @@
             "jersey": "25",
             "name": "Kaden Farrier",
             "position": "F",
-            "age": 17,
+            "age": 18,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10613,7 +10613,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-20T16:23:26.888Z",
+    "updatedAt": "2026-12-21T20:29:13.825Z",
     "stale": false
   },
   "coaches": {
