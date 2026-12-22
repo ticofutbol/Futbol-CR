@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-21T20:29:13.829Z",
-  "lastSuccessAt": "2026-12-21T20:29:13.829Z",
+  "generatedAt": "2026-12-22T18:23:19.962Z",
+  "lastSuccessAt": "2026-12-22T18:23:19.962Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-21T20:29:12.464Z",
+    "updatedAt": "2026-12-22T18:23:18.322Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-21T20:29:12.464Z",
+    "updatedAt": "2026-12-22T18:23:18.322Z",
     "stale": false
   },
   "playoffs": {
@@ -444,7 +444,54 @@
         "winner": null
       }
     ],
-    "final": null
+    "final": {
+      "stage": "final",
+      "teams": [
+        {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "seed": 2,
+          "aggregate": 0
+        },
+        {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "seed": 4,
+          "aggregate": 0
+        }
+      ],
+      "legs": [
+        {
+          "id": "401915250",
+          "date": "2026-12-24T02:00Z",
+          "state": "pre",
+          "completed": false,
+          "leg": 1,
+          "home": "2057",
+          "away": "7239",
+          "homeScore": "0",
+          "awayScore": "0"
+        },
+        {
+          "id": "401915248",
+          "date": "2026-12-27T02:00Z",
+          "state": "pre",
+          "completed": false,
+          "leg": 2,
+          "home": "7239",
+          "away": "2057",
+          "homeScore": "0",
+          "awayScore": "0"
+        }
+      ],
+      "winner": null
+    }
   },
   "accumulated": null,
   "results": {
@@ -5185,11 +5232,67 @@
         ]
       }
     },
-    "updatedAt": "2026-12-21T20:29:13.587Z",
+    "updatedAt": "2026-12-22T18:23:19.678Z",
     "stale": false
   },
   "upcoming": {
     "matches": [
+      {
+        "id": "401915250",
+        "date": "2026-12-24T02:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "Scheduled",
+        "venue": "Alejandro Morera Soto",
+        "home": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "final",
+        "leg": 1,
+        "seriesWinner": null
+      },
+      {
+        "id": "401915248",
+        "date": "2026-12-27T02:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "Scheduled",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "final",
+        "leg": 2,
+        "seriesWinner": null
+      },
       {
         "id": "401938432",
         "date": "2027-01-17T20:00Z",
@@ -5413,48 +5516,50 @@
         "stage": "regular",
         "leg": null,
         "seriesWinner": null
-      },
+      }
+    ],
+    "all": [
       {
-        "id": "401938427",
-        "date": "2027-01-24T20:00Z",
+        "id": "401915250",
+        "date": "2026-12-24T02:00Z",
         "state": "pre",
         "completed": false,
-        "statusText": "TBD",
-        "venue": "Estadio Municipal de Pérez Zeledón",
+        "statusText": "Scheduled",
+        "venue": "Alejandro Morera Soto",
         "home": {
-          "id": "7234",
-          "name": "Pérez Zeledón",
-          "short": "Pérez Zeledón",
-          "abbr": "ZEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
           "score": "0"
         },
         "away": {
-          "id": "859",
-          "name": "AD San Carlos",
-          "short": "San Carlos",
-          "abbr": "ADSC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
           "score": "0"
         },
-        "tournament": "Clausura",
-        "stage": "regular",
-        "leg": null,
+        "tournament": "Apertura",
+        "stage": "final",
+        "leg": 1,
         "seriesWinner": null
       },
       {
-        "id": "401938426",
-        "date": "2027-01-24T20:00Z",
+        "id": "401915248",
+        "date": "2026-12-27T02:00Z",
         "state": "pre",
         "completed": false,
-        "statusText": "TBD",
-        "venue": "Estadio Puente Piedra",
+        "statusText": "Scheduled",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
         "home": {
-          "id": "20705",
-          "name": "Sporting San José",
-          "short": "Spr. San José",
-          "abbr": "SSJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
           "score": "0"
         },
         "away": {
@@ -5465,13 +5570,11 @@
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
           "score": "0"
         },
-        "tournament": "Clausura",
-        "stage": "regular",
-        "leg": null,
+        "tournament": "Apertura",
+        "stage": "final",
+        "leg": 2,
         "seriesWinner": null
-      }
-    ],
-    "all": [
+      },
       {
         "id": "401938432",
         "date": "2027-01-17T20:00Z",
@@ -5893,7 +5996,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-21T20:29:13.322Z",
+    "updatedAt": "2026-12-22T18:23:19.217Z",
     "stale": false
   },
   "scorers": {
@@ -6737,7 +6840,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-21T20:29:13.665Z",
+    "updatedAt": "2026-12-22T18:23:19.680Z",
     "stale": false
   },
   "assists": {
@@ -7573,7 +7676,7 @@
             "jersey": "29",
             "name": "Nicolás Vargas",
             "position": "F",
-            "age": 33,
+            "age": 19,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -7808,7 +7911,7 @@
             "jersey": "7",
             "name": "José Pinto",
             "position": "F",
-            "age": 26,
+            "age": 29,
             "country": "Honduras",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/hon.png",
             "goals": 2,
@@ -8208,7 +8311,7 @@
             "jersey": "7",
             "name": "Anthony Hernández",
             "position": "F",
-            "age": 23,
+            "age": 25,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 2,
@@ -10016,7 +10119,7 @@
             "jersey": "18",
             "name": "Ricardo Peña",
             "position": "M",
-            "age": 34,
+            "age": 22,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10613,7 +10716,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-21T20:29:13.825Z",
+    "updatedAt": "2026-12-22T18:23:19.957Z",
     "stale": false
   },
   "coaches": {
