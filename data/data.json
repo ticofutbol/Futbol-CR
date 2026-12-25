@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-24T17:58:00.283Z",
-  "lastSuccessAt": "2026-12-24T17:58:00.283Z",
+  "generatedAt": "2026-12-25T17:58:33.387Z",
+  "lastSuccessAt": "2026-12-25T17:58:33.387Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-24T17:57:59.221Z",
+    "updatedAt": "2026-12-25T17:58:31.574Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-24T17:57:59.221Z",
+    "updatedAt": "2026-12-25T17:58:31.574Z",
     "stale": false
   },
   "playoffs": {
@@ -5258,7 +5258,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-24T17:58:00.050Z",
+    "updatedAt": "2026-12-25T17:58:33.040Z",
     "stale": false
   },
   "upcoming": {
@@ -5992,9 +5992,149 @@
         "stage": "regular",
         "leg": null,
         "seriesWinner": null
+      },
+      {
+        "id": "401938420",
+        "date": "2027-02-07T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938418",
+        "date": "2027-02-07T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Rafael Bolaños",
+        "home": {
+          "id": "132447",
+          "name": "Escorpiones Belén",
+          "short": "Belén",
+          "abbr": "BEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132447.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938419",
+        "date": "2027-02-07T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Carlos Alvarado",
+        "home": {
+          "id": "862",
+          "name": "Herediano",
+          "short": "Herediano",
+          "abbr": "HER",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/862.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938417",
+        "date": "2027-02-07T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Carlos Ugalde Álvarez",
+        "home": {
+          "id": "131790",
+          "name": "Inter de San Carlos",
+          "short": "San Carlos",
+          "abbr": "ISC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938416",
+        "date": "2027-02-07T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Lito Pérez",
+        "home": {
+          "id": "7237",
+          "name": "Puntarenas FC",
+          "short": "Puntarenas",
+          "abbr": "PUN",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-24T17:57:59.900Z",
+    "updatedAt": "2026-12-25T17:58:32.618Z",
     "stale": false
   },
   "scorers": {
@@ -6838,7 +6978,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-24T17:58:00.135Z",
+    "updatedAt": "2026-12-25T17:58:33.043Z",
     "stale": false
   },
   "assists": {
@@ -10691,7 +10831,7 @@
             "jersey": "90",
             "name": "José Pablo Córdoba",
             "position": "F",
-            "age": 28,
+            "age": 25,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10714,7 +10854,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-24T17:58:00.277Z",
+    "updatedAt": "2026-12-25T17:58:33.383Z",
     "stale": false
   },
   "coaches": {
