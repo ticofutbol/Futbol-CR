@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-25T17:58:33.387Z",
-  "lastSuccessAt": "2026-12-25T17:58:33.387Z",
+  "generatedAt": "2026-12-26T17:00:33.712Z",
+  "lastSuccessAt": "2026-12-26T17:00:33.712Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-25T17:58:31.574Z",
+    "updatedAt": "2026-12-26T17:00:30.662Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-25T17:58:31.574Z",
+    "updatedAt": "2026-12-26T17:00:30.662Z",
     "stale": false
   },
   "playoffs": {
@@ -5258,7 +5258,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-25T17:58:33.040Z",
+    "updatedAt": "2026-12-26T17:00:32.888Z",
     "stale": false
   },
   "upcoming": {
@@ -6134,7 +6134,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-25T17:58:32.618Z",
+    "updatedAt": "2026-12-26T17:00:32.305Z",
     "stale": false
   },
   "scorers": {
@@ -6978,7 +6978,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-25T17:58:33.043Z",
+    "updatedAt": "2026-12-26T17:00:32.891Z",
     "stale": false
   },
   "assists": {
@@ -7814,7 +7814,7 @@
             "jersey": "29",
             "name": "Nicolás Vargas",
             "position": "F",
-            "age": 19,
+            "age": 20,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10854,7 +10854,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-25T17:58:33.383Z",
+    "updatedAt": "2026-12-26T17:00:33.709Z",
     "stale": false
   },
   "coaches": {
