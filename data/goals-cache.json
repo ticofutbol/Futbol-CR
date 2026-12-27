@@ -1943,6 +1943,29 @@
       "type": "Goal"
     }
   ],
+  "401915248": [
+    {
+      "minute": "35'",
+      "playerId": "280546",
+      "player": "José De Jesús González",
+      "team": "Cartaginés",
+      "type": "Penalty - Scored"
+    },
+    {
+      "minute": "54'",
+      "playerId": "185890",
+      "player": "Alonso Hernández",
+      "team": "Cartaginés",
+      "type": "Goal"
+    },
+    {
+      "minute": "90'+3'",
+      "playerId": "256555",
+      "player": "Bernald Alfaro",
+      "team": "Cartaginés",
+      "type": "Goal"
+    }
+  ],
   "401915249": [],
   "401915250": [
     {

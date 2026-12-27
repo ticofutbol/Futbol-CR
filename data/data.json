@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-26T17:00:33.712Z",
-  "lastSuccessAt": "2026-12-26T17:00:33.712Z",
+  "generatedAt": "2026-12-27T04:07:28.348Z",
+  "lastSuccessAt": "2026-12-27T04:07:28.348Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-26T17:00:30.662Z",
+    "updatedAt": "2026-12-27T04:07:26.935Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-26T17:00:30.662Z",
+    "updatedAt": "2026-12-27T04:07:26.935Z",
     "stale": false
   },
   "playoffs": {
@@ -454,7 +454,7 @@
           "abbr": "CAR",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
           "seed": 2,
-          "aggregate": 0
+          "aggregate": 3
         },
         {
           "id": "2057",
@@ -481,22 +481,68 @@
         {
           "id": "401915248",
           "date": "2026-12-27T02:00Z",
-          "state": "pre",
-          "completed": false,
+          "state": "post",
+          "completed": true,
           "leg": 2,
           "home": "7239",
           "away": "2057",
-          "homeScore": "0",
+          "homeScore": "3",
           "awayScore": "0"
         }
       ],
-      "winner": null
+      "winner": "7239"
     }
   },
   "accumulated": null,
   "results": {
     "tournament": "Apertura",
     "matches": [
+      {
+        "id": "401915248",
+        "date": "2026-12-27T02:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "3"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "final",
+        "leg": 2,
+        "seriesWinner": "7239",
+        "goals": [
+          {
+            "minute": "35'",
+            "player": "José González",
+            "side": "home",
+            "pen": true
+          },
+          {
+            "minute": "54'",
+            "player": "Alonso Hernández",
+            "side": "home"
+          },
+          {
+            "minute": "90'+3'",
+            "player": "Bernald Alfaro",
+            "side": "home"
+          }
+        ]
+      },
       {
         "id": "401915250",
         "date": "2026-12-24T02:00Z",
@@ -840,55 +886,55 @@
             "side": "home"
           }
         ]
-      },
-      {
-        "id": "401876813",
-        "date": "2026-11-28T02:00Z",
-        "state": "post",
-        "completed": true,
-        "statusText": "FT",
-        "venue": "Estadio Carlos Alvarado",
-        "home": {
-          "id": "862",
-          "name": "Herediano",
-          "short": "Herediano",
-          "abbr": "HER",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/862.png",
-          "score": "2"
-        },
-        "away": {
-          "id": "132447",
-          "name": "Escorpiones Belén",
-          "short": "Belén",
-          "abbr": "BEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132447.png",
-          "score": "1"
-        },
-        "tournament": "Apertura",
-        "stage": "regular",
-        "leg": null,
-        "seriesWinner": null,
-        "round": 18,
-        "goals": [
-          {
-            "minute": "45'+2'",
-            "player": "Danilo Pimpinati",
-            "side": "away"
-          },
-          {
-            "minute": "61'",
-            "player": "Elías Aguilar",
-            "side": "home"
-          },
-          {
-            "minute": "85'",
-            "player": "Fernando Lesme",
-            "side": "home"
-          }
-        ]
       }
     ],
     "all": [
+      {
+        "id": "401915248",
+        "date": "2026-12-27T02:00Z",
+        "state": "post",
+        "completed": true,
+        "statusText": "FT",
+        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "home": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "3"
+        },
+        "away": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "0"
+        },
+        "tournament": "Apertura",
+        "stage": "final",
+        "leg": 2,
+        "seriesWinner": "7239",
+        "goals": [
+          {
+            "minute": "35'",
+            "player": "José González",
+            "side": "home",
+            "pen": true
+          },
+          {
+            "minute": "54'",
+            "player": "Alonso Hernández",
+            "side": "home"
+          },
+          {
+            "minute": "90'+3'",
+            "player": "Bernald Alfaro",
+            "side": "home"
+          }
+        ]
+      },
       {
         "id": "401915250",
         "date": "2026-12-24T02:00Z",
@@ -5144,11 +5190,11 @@
         "P"
       ],
       "2057": [
+        "P",
         "G",
         "P",
         "G",
-        "E",
-        "P"
+        "E"
       ],
       "7234": [
         "P",
@@ -5165,10 +5211,10 @@
         "E"
       ],
       "7239": [
+        "G",
         "P",
         "E",
         "E",
-        "G",
         "G"
       ],
       "20705": [
@@ -5194,8 +5240,8 @@
       ]
     },
     "stats": {
-      "matches": 95,
-      "goals": 257,
+      "matches": 96,
+      "goals": 260,
       "biggest": {
         "id": "401876842",
         "date": "2026-10-16T02:00Z",
@@ -5258,39 +5304,11 @@
         ]
       }
     },
-    "updatedAt": "2026-12-26T17:00:32.888Z",
+    "updatedAt": "2026-12-27T04:07:28.080Z",
     "stale": false
   },
   "upcoming": {
     "matches": [
-      {
-        "id": "401915248",
-        "date": "2026-12-27T02:00Z",
-        "state": "pre",
-        "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
-        "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
-          "score": "0"
-        },
-        "away": {
-          "id": "2057",
-          "name": "Alajuelense",
-          "short": "Alajuelense",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-          "score": "0"
-        },
-        "tournament": "Apertura",
-        "stage": "final",
-        "leg": 2,
-        "seriesWinner": null
-      },
       {
         "id": "401938432",
         "date": "2027-01-17T20:00Z",
@@ -5542,22 +5560,20 @@
         "stage": "regular",
         "leg": null,
         "seriesWinner": null
-      }
-    ],
-    "all": [
+      },
       {
-        "id": "401915248",
-        "date": "2026-12-27T02:00Z",
+        "id": "401938426",
+        "date": "2027-01-24T20:00Z",
         "state": "pre",
         "completed": false,
-        "statusText": "Scheduled",
-        "venue": "Estadio José Rafael \"Fello\" Meza Ivankovich",
+        "statusText": "TBD",
+        "venue": "Estadio Puente Piedra",
         "home": {
-          "id": "7239",
-          "name": "Cartaginés",
-          "short": "Cartaginés",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
           "score": "0"
         },
         "away": {
@@ -5568,11 +5584,13 @@
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
           "score": "0"
         },
-        "tournament": "Apertura",
-        "stage": "final",
-        "leg": 2,
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
         "seriesWinner": null
-      },
+      }
+    ],
+    "all": [
       {
         "id": "401938432",
         "date": "2027-01-17T20:00Z",
@@ -6134,19 +6152,19 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-26T17:00:32.305Z",
+    "updatedAt": "2026-12-27T04:07:27.737Z",
     "stale": false
   },
   "scorers": {
-    "matchesCounted": 95,
-    "goalsCounted": 254,
+    "matchesCounted": 96,
+    "goalsCounted": 257,
     "corrections": 4,
     "rows": [
       {
         "playerId": "185890",
         "player": "Alonso Hernández",
         "team": "Cartaginés",
-        "goals": 10,
+        "goals": 11,
         "penalties": 0
       },
       {
@@ -6246,7 +6264,7 @@
         "playerId": "185890",
         "player": "Alonso Hernández",
         "team": "Cartaginés",
-        "goals": 10,
+        "goals": 11,
         "penalties": 0
       },
       {
@@ -6411,6 +6429,13 @@
         "penalties": 1
       },
       {
+        "playerId": "280546",
+        "player": "José González",
+        "team": "Cartaginés",
+        "goals": 4,
+        "penalties": 2
+      },
+      {
         "playerId": "229883",
         "player": "Allan Cruz",
         "team": "Herediano",
@@ -6442,13 +6467,6 @@
         "playerId": "381345",
         "player": "Fernando Lesme",
         "team": "Herediano",
-        "goals": 3,
-        "penalties": 1
-      },
-      {
-        "playerId": "280546",
-        "player": "José González",
-        "team": "Cartaginés",
         "goals": 3,
         "penalties": 1
       },
@@ -6491,6 +6509,13 @@
         "playerId": "277201",
         "player": "Axel Amador",
         "team": "Pérez Zeledón",
+        "goals": 2,
+        "penalties": 0
+      },
+      {
+        "playerId": "256555",
+        "player": "Bernald Alfaro",
+        "team": "Cartaginés",
         "goals": 2,
         "penalties": 0
       },
@@ -6652,13 +6677,6 @@
         "playerId": "330909",
         "player": "Bancy Hernández",
         "team": "Saprissa",
-        "goals": 1,
-        "penalties": 0
-      },
-      {
-        "playerId": "256555",
-        "player": "Bernald Alfaro",
-        "team": "Cartaginés",
         "goals": 1,
         "penalties": 0
       },
@@ -6978,7 +6996,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-26T17:00:32.891Z",
+    "updatedAt": "2026-12-27T04:07:28.149Z",
     "stale": false
   },
   "assists": {
@@ -7697,7 +7715,7 @@
             "age": 29,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 1,
+            "goals": 2,
             "penalties": 0,
             "assists": 1
           },
@@ -7757,8 +7775,8 @@
             "age": 28,
             "country": "México",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-            "goals": 3,
-            "penalties": 1,
+            "goals": 4,
+            "penalties": 2,
             "assists": 4
           },
           {
@@ -7793,7 +7811,7 @@
             "age": 32,
             "country": "Estados Unidos",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-            "goals": 10,
+            "goals": 11,
             "penalties": 0,
             "assists": 0
           },
@@ -10854,7 +10872,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-26T17:00:33.709Z",
+    "updatedAt": "2026-12-27T04:07:28.342Z",
     "stale": false
   },
   "coaches": {
@@ -10895,7 +10913,7 @@
       },
       {
         "club": "Cartaginés",
-        "titles": 4
+        "titles": 5
       },
       {
         "club": "Orión",
@@ -11211,9 +11229,3558 @@
       "campeon": "Herediano",
       "subcampeon": "Saprissa",
       "goleador": "Marcel Hernández (12)"
+    },
+    {
+      "torneo": "Apertura 2026",
+      "campeon": "Cartaginés",
+      "subcampeon": "Alajuelense",
+      "goleador": "Alonso Hernández (11)"
     }
   ],
-  "archives": [],
+  "archives": [
+    {
+      "torneo": "Apertura 2026",
+      "guardado": "2026-12-27T04:07:28.345Z",
+      "campeon": {
+        "id": "7239",
+        "name": "Cartaginés",
+        "short": "Cartaginés",
+        "abbr": "CAR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+        "seed": 2,
+        "aggregate": 3
+      },
+      "subcampeon": {
+        "id": "2057",
+        "name": "Alajuelense",
+        "short": "Alajuelense",
+        "abbr": "ALA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+        "seed": 4,
+        "aggregate": 1
+      },
+      "playoffs": {
+        "projected": false,
+        "semis": [
+          {
+            "stage": "semifinal",
+            "teams": [
+              {
+                "id": "858",
+                "name": "Saprissa",
+                "short": "Saprissa",
+                "abbr": "SAP",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+                "seed": 1,
+                "aggregate": 1
+              },
+              {
+                "id": "2057",
+                "name": "Alajuelense",
+                "short": "Alajuelense",
+                "abbr": "ALA",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+                "seed": 4,
+                "aggregate": 1
+              }
+            ],
+            "legs": [
+              {
+                "id": "401915251",
+                "date": "2026-12-10T02:00Z",
+                "state": "post",
+                "completed": true,
+                "leg": 1,
+                "home": "2057",
+                "away": "858",
+                "homeScore": "1",
+                "awayScore": "0"
+              },
+              {
+                "id": "401915247",
+                "date": "2026-12-13T02:00Z",
+                "state": "post",
+                "completed": true,
+                "leg": 2,
+                "home": "858",
+                "away": "2057",
+                "homeScore": "1",
+                "awayScore": "0"
+              }
+            ],
+            "winner": null
+          },
+          {
+            "stage": "semifinal",
+            "teams": [
+              {
+                "id": "7239",
+                "name": "Cartaginés",
+                "short": "Cartaginés",
+                "abbr": "CAR",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+                "seed": 2,
+                "aggregate": 0
+              },
+              {
+                "id": "20705",
+                "name": "Sporting San José",
+                "short": "Spr. San José",
+                "abbr": "SSJ",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+                "seed": 3,
+                "aggregate": 0
+              }
+            ],
+            "legs": [
+              {
+                "id": "401915249",
+                "date": "2026-12-11T02:00Z",
+                "state": "post",
+                "completed": true,
+                "leg": 1,
+                "home": "20705",
+                "away": "7239",
+                "homeScore": "0",
+                "awayScore": "0"
+              },
+              {
+                "id": "401915246",
+                "date": "2026-12-13T17:00Z",
+                "state": "post",
+                "completed": true,
+                "leg": 2,
+                "home": "7239",
+                "away": "20705",
+                "homeScore": "0",
+                "awayScore": "0"
+              }
+            ],
+            "winner": null
+          }
+        ],
+        "final": {
+          "stage": "final",
+          "teams": [
+            {
+              "id": "7239",
+              "name": "Cartaginés",
+              "short": "Cartaginés",
+              "abbr": "CAR",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+              "seed": 2,
+              "aggregate": 3
+            },
+            {
+              "id": "2057",
+              "name": "Alajuelense",
+              "short": "Alajuelense",
+              "abbr": "ALA",
+              "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+              "seed": 4,
+              "aggregate": 1
+            }
+          ],
+          "legs": [
+            {
+              "id": "401915250",
+              "date": "2026-12-24T02:00Z",
+              "state": "post",
+              "completed": true,
+              "leg": 1,
+              "home": "2057",
+              "away": "7239",
+              "homeScore": "1",
+              "awayScore": "0"
+            },
+            {
+              "id": "401915248",
+              "date": "2026-12-27T02:00Z",
+              "state": "post",
+              "completed": true,
+              "leg": 2,
+              "home": "7239",
+              "away": "2057",
+              "homeScore": "3",
+              "awayScore": "0"
+            }
+          ],
+          "winner": "7239"
+        }
+      },
+      "tabla": [
+        {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "rank": 1,
+          "pj": 18,
+          "g": 12,
+          "e": 1,
+          "p": 5,
+          "gf": 37,
+          "gc": 17,
+          "dg": 20,
+          "pts": 37
+        },
+        {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "rank": 2,
+          "pj": 18,
+          "g": 12,
+          "e": 1,
+          "p": 5,
+          "gf": 36,
+          "gc": 21,
+          "dg": 15,
+          "pts": 37
+        },
+        {
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+          "rank": 3,
+          "pj": 18,
+          "g": 11,
+          "e": 3,
+          "p": 4,
+          "gf": 36,
+          "gc": 26,
+          "dg": 10,
+          "pts": 36
+        },
+        {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "rank": 4,
+          "pj": 18,
+          "g": 8,
+          "e": 6,
+          "p": 4,
+          "gf": 29,
+          "gc": 18,
+          "dg": 11,
+          "pts": 30
+        },
+        {
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "rank": 5,
+          "pj": 18,
+          "g": 8,
+          "e": 4,
+          "p": 6,
+          "gf": 20,
+          "gc": 22,
+          "dg": -2,
+          "pts": 28
+        },
+        {
+          "id": "7237",
+          "name": "Puntarenas FC",
+          "short": "Puntarenas",
+          "abbr": "PUN",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
+          "rank": 6,
+          "pj": 18,
+          "g": 6,
+          "e": 4,
+          "p": 8,
+          "gf": 20,
+          "gc": 26,
+          "dg": -6,
+          "pts": 22
+        },
+        {
+          "id": "131790",
+          "name": "Inter de San Carlos",
+          "short": "San Carlos",
+          "abbr": "ISC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
+          "rank": 7,
+          "pj": 18,
+          "g": 5,
+          "e": 5,
+          "p": 8,
+          "gf": 22,
+          "gc": 32,
+          "dg": -10,
+          "pts": 20
+        },
+        {
+          "id": "862",
+          "name": "Herediano",
+          "short": "Herediano",
+          "abbr": "HER",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/862.png",
+          "rank": 8,
+          "pj": 18,
+          "g": 5,
+          "e": 3,
+          "p": 10,
+          "gf": 19,
+          "gc": 24,
+          "dg": -5,
+          "pts": 18
+        },
+        {
+          "id": "132447",
+          "name": "Escorpiones Belén",
+          "short": "Belén",
+          "abbr": "BEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132447.png",
+          "rank": 9,
+          "pj": 18,
+          "g": 4,
+          "e": 2,
+          "p": 12,
+          "gf": 23,
+          "gc": 36,
+          "dg": -13,
+          "pts": 14
+        },
+        {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "rank": 10,
+          "pj": 18,
+          "g": 2,
+          "e": 5,
+          "p": 11,
+          "gf": 13,
+          "gc": 33,
+          "dg": -20,
+          "pts": 11
+        }
+      ],
+      "goleadores": [
+        {
+          "playerId": "185890",
+          "player": "Alonso Hernández",
+          "team": "Cartaginés",
+          "goals": 11,
+          "penalties": 0
+        },
+        {
+          "playerId": "352169",
+          "player": "Kenyel Michel",
+          "team": "Alajuelense",
+          "goals": 8,
+          "penalties": 0
+        },
+        {
+          "playerId": "208436",
+          "player": "Ronaldo Cisneros",
+          "team": "Alajuelense",
+          "goals": 8,
+          "penalties": 2
+        },
+        {
+          "playerId": "166669",
+          "player": "Joel Campbell",
+          "team": "Inter de San Carlos",
+          "goals": 7,
+          "penalties": 5
+        },
+        {
+          "playerId": "407914",
+          "player": "Dariel Castrillo",
+          "team": "Puntarenas FC",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "playerId": "328392",
+          "player": "Doryan Rodríguez",
+          "team": "Puntarenas FC",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "playerId": "320433",
+          "player": "Joshua Navarro",
+          "team": "Sporting San José",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "playerId": "205163",
+          "player": "Juan Carlos Gaete",
+          "team": "Cartaginés",
+          "goals": 6,
+          "penalties": 0
+        },
+        {
+          "playerId": "253612",
+          "player": "Brian Martínez",
+          "team": "AD San Carlos",
+          "goals": 6,
+          "penalties": 1
+        },
+        {
+          "playerId": "3100022",
+          "player": "Danilo Pimpinati",
+          "team": "Escorpiones Belén",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "playerId": "227608",
+          "player": "Gabriel Leiva",
+          "team": "Sporting San José",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "playerId": "310005",
+          "player": "Geancarlo Castro",
+          "team": "Cartaginés",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "playerId": "316735",
+          "player": "Newton Williams",
+          "team": "Saprissa",
+          "goals": 5,
+          "penalties": 0
+        },
+        {
+          "playerId": "176491",
+          "player": "Raúl Vidal",
+          "team": "AD San Carlos",
+          "goals": 5,
+          "penalties": 0
+        }
+      ],
+      "asistencias": [
+        {
+          "player": "Luis Paradela",
+          "team": "Saprissa",
+          "assists": 7
+        },
+        {
+          "player": "Manuel Morán",
+          "team": "Cartaginés",
+          "assists": 6
+        },
+        {
+          "player": "José González",
+          "team": "Cartaginés",
+          "assists": 4
+        },
+        {
+          "player": "Kenneth Cerdas",
+          "team": "AD San Carlos",
+          "assists": 4
+        },
+        {
+          "player": "Adrián Chévez",
+          "team": "Sporting San José",
+          "assists": 3
+        },
+        {
+          "player": "Creichel Pérez",
+          "team": "Alajuelense",
+          "assists": 3
+        },
+        {
+          "player": "Geancarlo Castro",
+          "team": "Cartaginés",
+          "assists": 3
+        },
+        {
+          "player": "Jefry Valverde",
+          "team": "AD San Carlos",
+          "assists": 3
+        },
+        {
+          "player": "Joel Campbell",
+          "team": "Inter de San Carlos",
+          "assists": 3
+        },
+        {
+          "player": "Juanpi",
+          "team": "Alajuelense",
+          "assists": 3
+        },
+        {
+          "player": "Marcos Ureña",
+          "team": "Sporting San José",
+          "assists": 3
+        },
+        {
+          "player": "Mariano Torres",
+          "team": "Saprissa",
+          "assists": 3
+        },
+        {
+          "player": "Mayron George",
+          "team": "Sporting San José",
+          "assists": 3
+        },
+        {
+          "player": "Newton Williams",
+          "team": "Saprissa",
+          "assists": 3
+        }
+      ],
+      "partidos": [
+        {
+          "date": "2026-07-24T02:00Z",
+          "round": 1,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "1"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "30'",
+              "player": "Dariel Castrillo",
+              "side": "away"
+            },
+            {
+              "minute": "45'+2'",
+              "player": "Santiago Vargas",
+              "side": "home"
+            }
+          ],
+          "note": "Herediano ganó 3-0 en la mesa: Puntarenas alineó a Walter Cortés, que tenía una suspensión pendiente."
+        },
+        {
+          "date": "2026-07-25T02:00Z",
+          "round": 1,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "5"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "47'",
+              "player": "Orlando Sinclair",
+              "side": "home"
+            },
+            {
+              "minute": "55'",
+              "player": "José Alvarado",
+              "side": "away"
+            },
+            {
+              "minute": "59'",
+              "player": "Luis Paradela",
+              "side": "home"
+            },
+            {
+              "minute": "67'",
+              "player": "Luis Paradela",
+              "side": "home"
+            },
+            {
+              "minute": "70'",
+              "player": "Newton Williams",
+              "side": "home"
+            },
+            {
+              "minute": "82'",
+              "player": "Fabricio Urbina",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-25T23:00Z",
+          "round": 1,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "3"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "30'",
+              "player": "Juan Carlos Gaete",
+              "side": "home"
+            },
+            {
+              "minute": "47'",
+              "player": "Juan Carlos Gaete",
+              "side": "home"
+            },
+            {
+              "minute": "58'",
+              "player": "Kevin Briceño",
+              "side": "away",
+              "og": true
+            },
+            {
+              "minute": "78'",
+              "player": "Bernald Alfaro",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-26T02:00Z",
+          "round": 1,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "1"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "30'",
+              "player": "Renzo Carballo",
+              "side": "home"
+            },
+            {
+              "minute": "87'",
+              "player": "Kenyel Michel",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-07-26T23:00Z",
+          "round": 1,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "0"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "3"
+          },
+          "goals": [],
+          "note": "Ganado en la mesa: San Carlos no pudo jugar porque tenía la licencia suspendida."
+        },
+        {
+          "date": "2026-08-01T23:00Z",
+          "round": 2,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "37'",
+              "player": "Jaylon Hadden",
+              "side": "home"
+            },
+            {
+              "minute": "45'+6'",
+              "player": "Renzo Carballo",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-02T02:00Z",
+          "round": 2,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "2"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "72'",
+              "player": "Anthony Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "75'",
+              "player": "Raúl López",
+              "side": "away"
+            },
+            {
+              "minute": "90'+4'",
+              "player": "Alexis Gamboa",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-02T22:00Z",
+          "round": 2,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "65'",
+              "player": "Newton Williams",
+              "side": "home"
+            },
+            {
+              "minute": "69'",
+              "player": "Newton Williams",
+              "side": "home"
+            },
+            {
+              "minute": "83'",
+              "player": "Kenneth Cerdas",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-03T00:30Z",
+          "round": 2,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "9'",
+              "player": "Yurguin Román",
+              "side": "away"
+            },
+            {
+              "minute": "22'",
+              "player": "Joel Campbell",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-08-04T02:00Z",
+          "round": 2,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "27'",
+              "player": "José Alvarado",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-08T02:00Z",
+          "round": 3,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "2"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "52'",
+              "player": "José González",
+              "side": "home"
+            },
+            {
+              "minute": "62'",
+              "player": "Alexander López",
+              "side": "away"
+            },
+            {
+              "minute": "86'",
+              "player": "Geancarlo Castro",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-09T00:00Z",
+          "round": 3,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "0"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "goals": []
+        },
+        {
+          "date": "2026-08-09T02:00Z",
+          "round": 3,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "0"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "35'",
+              "player": "Jefferson Brenes",
+              "side": "away"
+            },
+            {
+              "minute": "73'",
+              "player": "Jefferson Brenes",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-09T21:00Z",
+          "round": 3,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "2"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "13'",
+              "player": "Érick Torres",
+              "side": "home"
+            },
+            {
+              "minute": "65'",
+              "player": "Joel Campbell",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-08-10T00:00Z",
+          "round": 3,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "33'",
+              "player": "Rashir Parkins",
+              "side": "away"
+            },
+            {
+              "minute": "66'",
+              "player": "Jeison Lucumi",
+              "side": "away"
+            },
+            {
+              "minute": "84'",
+              "player": "Kenyel Michel",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-15T02:00Z",
+          "round": 4,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "62'",
+              "player": "Brian Martínez",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-08-15T22:00Z",
+          "round": 4,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "2"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "28'",
+              "player": "Doryan Rodríguez",
+              "side": "away"
+            },
+            {
+              "minute": "41'",
+              "player": "Alexis Gamboa",
+              "side": "home"
+            },
+            {
+              "minute": "69'",
+              "player": "Kenyel Michel",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-16T02:00Z",
+          "round": 4,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "3"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "13'",
+              "player": "Jefferson Brenes",
+              "side": "home"
+            },
+            {
+              "minute": "31'",
+              "player": "Alonso Hernández",
+              "side": "away"
+            },
+            {
+              "minute": "34'",
+              "player": "Jefferson Brenes",
+              "side": "home"
+            },
+            {
+              "minute": "77'",
+              "player": "Bancy Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "88'",
+              "player": "Carlos Barahona",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-16T22:00Z",
+          "round": 4,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "9'",
+              "player": "Randy Vega",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-18T02:00Z",
+          "round": 4,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "2"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "2'",
+              "player": "Josimar Méndez",
+              "side": "home"
+            },
+            {
+              "minute": "4'",
+              "player": "Marcos Ureña",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-22T01:00Z",
+          "round": 5,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "81'",
+              "player": "Doryan Rodríguez",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-22T23:00Z",
+          "round": 5,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "4"
+          },
+          "goals": [
+            {
+              "minute": "23'",
+              "player": "Rodolfo Montiel",
+              "side": "home",
+              "pen": true
+            },
+            {
+              "minute": "45'+2'",
+              "player": "Alonso Hernández",
+              "side": "away"
+            },
+            {
+              "minute": "70'",
+              "player": "Alonso Hernández",
+              "side": "away"
+            },
+            {
+              "minute": "79'",
+              "player": "Juan Carlos Gaete",
+              "side": "away"
+            },
+            {
+              "minute": "85'",
+              "player": "Juan Carlos Gaete",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-23T02:00Z",
+          "round": 5,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "53'",
+              "player": "José Pinto",
+              "side": "away"
+            },
+            {
+              "minute": "67'",
+              "player": "Alexander López",
+              "side": "away"
+            },
+            {
+              "minute": "88'",
+              "player": "Daniel Colindres",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-23T21:00Z",
+          "round": 5,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "78'",
+              "player": "Joel Campbell",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-08-24T00:00Z",
+          "round": 5,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "0"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "71'",
+              "player": "Jefferson Rivera",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-29T02:00Z",
+          "round": 6,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "2"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "5'",
+              "player": "Gabriel Leiva",
+              "side": "home"
+            },
+            {
+              "minute": "88'",
+              "player": "Joshua Navarro",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-30T02:00Z",
+          "round": 6,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "45'",
+              "player": "Ronaldo Cisneros",
+              "side": "away"
+            },
+            {
+              "minute": "49'",
+              "player": "Elián Quesada",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-30T17:00Z",
+          "round": 6,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "1"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "44'",
+              "player": "Alonso Hernández",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-30T22:00Z",
+          "round": 6,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "39'",
+              "player": "Dariel Castrillo",
+              "side": "away"
+            },
+            {
+              "minute": "46'",
+              "player": "Jorman Aguilar",
+              "side": "home"
+            },
+            {
+              "minute": "90'+3'",
+              "player": "Amferny Sinclair",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-31T00:00Z",
+          "round": 6,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "34'",
+              "player": "Gerson Torres",
+              "side": "home"
+            },
+            {
+              "minute": "55'",
+              "player": "Andrey Soto",
+              "side": "home"
+            },
+            {
+              "minute": "58'",
+              "player": "Christian Muñoz",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-05T02:00Z",
+          "round": 7,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "0"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "45'+2'",
+              "player": "Joel Campbell",
+              "side": "away",
+              "pen": true
+            },
+            {
+              "minute": "73'",
+              "player": "Joel Campbell",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-05T23:00Z",
+          "round": 7,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "2"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "5'",
+              "player": "José Alvarado",
+              "side": "away"
+            },
+            {
+              "minute": "33'",
+              "player": "Fernando Lesme",
+              "side": "home",
+              "pen": true
+            },
+            {
+              "minute": "67'",
+              "player": "Ronaldo Araya",
+              "side": "home"
+            },
+            {
+              "minute": "79'",
+              "player": "Axel Amador",
+              "side": "away"
+            },
+            {
+              "minute": "90'",
+              "player": "Marvin Angulo",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-06T02:00Z",
+          "round": 7,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "0"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "45'+3'",
+              "player": "Orlando Sinclair",
+              "side": "away"
+            },
+            {
+              "minute": "52'",
+              "player": "Sebastián Acuña",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-06T22:00Z",
+          "round": 7,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "7'",
+              "player": "Alonso Hernández",
+              "side": "away"
+            },
+            {
+              "minute": "35'",
+              "player": "Hiram Muñoz",
+              "side": "home"
+            },
+            {
+              "minute": "65'",
+              "player": "Geancarlo Castro",
+              "side": "away"
+            },
+            {
+              "minute": "73'",
+              "player": "Geancarlo Castro",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-07T01:00Z",
+          "round": 7,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "40'",
+              "player": "Brian Martínez",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-12T02:00Z",
+          "round": 8,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "11'",
+              "player": "Brian Martínez",
+              "side": "away"
+            },
+            {
+              "minute": "19'",
+              "player": "Brian Martínez",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-12T23:00Z",
+          "round": 8,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "11'",
+              "player": "Dariel Castrillo",
+              "side": "away"
+            },
+            {
+              "minute": "90'",
+              "player": "Juan Luis Pérez",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-13T02:00Z",
+          "round": 8,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "0"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "82'",
+              "player": "Keyner Brown",
+              "side": "away"
+            },
+            {
+              "minute": "89'",
+              "player": "Ronaldo Araya",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-13T22:00Z",
+          "round": 8,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "4"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "2'",
+              "player": "Gabriel Leiva",
+              "side": "home"
+            },
+            {
+              "minute": "29'",
+              "player": "Andrey Soto",
+              "side": "away"
+            },
+            {
+              "minute": "30'",
+              "player": "Youstin Salas",
+              "side": "home"
+            },
+            {
+              "minute": "42'",
+              "player": "Mayron George",
+              "side": "home",
+              "pen": true
+            },
+            {
+              "minute": "64'",
+              "player": "Gabriel Leiva",
+              "side": "home"
+            },
+            {
+              "minute": "82'",
+              "player": "Ariel Rodríguez",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-14T00:00Z",
+          "round": 8,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "3"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "12'",
+              "player": "Claudio Montero",
+              "side": "home",
+              "pen": true
+            },
+            {
+              "minute": "22'",
+              "player": "Farbod Samadian",
+              "side": "home",
+              "og": true
+            },
+            {
+              "minute": "72'",
+              "player": "Douglas López",
+              "side": "home"
+            },
+            {
+              "minute": "74'",
+              "player": "Ronaldo Cisneros",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-19T02:00Z",
+          "round": 9,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "25'",
+              "player": "José Pinto",
+              "side": "away"
+            },
+            {
+              "minute": "36'",
+              "player": "Axel Amador",
+              "side": "home"
+            },
+            {
+              "minute": "47'",
+              "player": "Gabriel Leiva",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-19T23:00Z",
+          "round": 9,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "42'",
+              "player": "Kevin Cabezas",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-20T02:00Z",
+          "round": 9,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "7'",
+              "player": "Orlando Sinclair",
+              "side": "home"
+            },
+            {
+              "minute": "90'+1'",
+              "player": "Mariano Torres",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-09-20T23:00Z",
+          "round": 9,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "5"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "14'",
+              "player": "Ronaldo Cisneros",
+              "side": "home"
+            },
+            {
+              "minute": "20'",
+              "player": "Kenyel Michel",
+              "side": "home"
+            },
+            {
+              "minute": "64'",
+              "player": "Kenyel Michel",
+              "side": "home"
+            },
+            {
+              "minute": "80'",
+              "player": "Ronaldo Cisneros",
+              "side": "home",
+              "pen": true
+            },
+            {
+              "minute": "84'",
+              "player": "John Ruiz",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-09-21T01:00Z",
+          "round": 9,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "28'",
+              "player": "Jefferson Rivera",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-10T02:00Z",
+          "round": 10,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "3"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "10'",
+              "player": "Gabriel Leiva",
+              "side": "home"
+            },
+            {
+              "minute": "58'",
+              "player": "Alonso Hernández",
+              "side": "away"
+            },
+            {
+              "minute": "72'",
+              "player": "Joshua Navarro",
+              "side": "home"
+            },
+            {
+              "minute": "90'+1'",
+              "player": "Daniel Colindres",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-10T21:00Z",
+          "round": 10,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "43'",
+              "player": "Joaquín Aguirre",
+              "side": "away"
+            },
+            {
+              "minute": "51'",
+              "player": "Érick Torres",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-10T23:00Z",
+          "round": 10,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "45'",
+              "player": "Ronaldo Cisneros",
+              "side": "away"
+            },
+            {
+              "minute": "90'",
+              "player": "Dariel Castrillo",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-11T02:00Z",
+          "round": 10,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "5'",
+              "player": "Brian Martínez",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-11T23:00Z",
+          "round": 10,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "35'",
+              "player": "John Jairo Ruiz",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-14T00:00Z",
+          "round": 11,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "3"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "29'",
+              "player": "José González",
+              "side": "home"
+            },
+            {
+              "minute": "45'+2'",
+              "player": "Yeltsin Tejeda",
+              "side": "away"
+            },
+            {
+              "minute": "68'",
+              "player": "Juan Carlos Gaete",
+              "side": "home"
+            },
+            {
+              "minute": "90'+5'",
+              "player": "Geancarlo Castro",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-14T02:00Z",
+          "round": 11,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "31'",
+              "player": "Wilmer Azofeifa",
+              "side": "away"
+            },
+            {
+              "minute": "51'",
+              "player": "Yosel Piedra",
+              "side": "away",
+              "og": true
+            },
+            {
+              "minute": "56'",
+              "player": "Roberto Córdoba",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-14T23:00Z",
+          "round": 11,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "4"
+          },
+          "goals": [
+            {
+              "minute": "11'",
+              "player": "Deyver Vega",
+              "side": "away"
+            },
+            {
+              "minute": "21'",
+              "player": "Danilo Pimpinati",
+              "side": "away"
+            },
+            {
+              "minute": "28'",
+              "player": "Mauricio Núñez",
+              "side": "home"
+            },
+            {
+              "minute": "29'",
+              "player": "Danilo Pimpinati",
+              "side": "away"
+            },
+            {
+              "minute": "86'",
+              "player": "Rodolfo Montiel",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-15T02:00Z",
+          "round": 11,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "8'",
+              "player": "Ronaldo Cisneros",
+              "side": "home"
+            },
+            {
+              "minute": "45'+6'",
+              "player": "Fernando Lesme",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-16T02:00Z",
+          "round": 11,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "6"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "17'",
+              "player": "Sebastián Acuña",
+              "side": "home"
+            },
+            {
+              "minute": "26'",
+              "player": "Andrey Soto",
+              "side": "home"
+            },
+            {
+              "minute": "38'",
+              "player": "Jorkaeff Azofeifa",
+              "side": "home"
+            },
+            {
+              "minute": "55'",
+              "player": "Gerson Torres",
+              "side": "home"
+            },
+            {
+              "minute": "69'",
+              "player": "Kendall Waston",
+              "side": "home"
+            },
+            {
+              "minute": "78'",
+              "player": "Orlando Sinclair",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-18T02:00Z",
+          "round": 12,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "2"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "16'",
+              "player": "Juanpi",
+              "side": "away"
+            },
+            {
+              "minute": "21'",
+              "player": "Rachid Chirino",
+              "side": "home"
+            },
+            {
+              "minute": "23'",
+              "player": "Juanpi",
+              "side": "away"
+            },
+            {
+              "minute": "59'",
+              "player": "Wilmer Azofeifa",
+              "side": "home"
+            },
+            {
+              "minute": "70'",
+              "player": "Kenyel Michel",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-18T17:00Z",
+          "round": 12,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "1"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "44'",
+              "player": "Sebastián Acuña",
+              "side": "home",
+              "og": true
+            }
+          ]
+        },
+        {
+          "date": "2026-10-18T22:00Z",
+          "round": 12,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "69'",
+              "player": "Daniel González",
+              "side": "away"
+            },
+            {
+              "minute": "71'",
+              "player": "Allan Cruz",
+              "side": "away"
+            },
+            {
+              "minute": "75'",
+              "player": "Elías Aguilar",
+              "side": "away",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20T00:00Z",
+          "round": 12,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "3"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "8'",
+              "player": "Alexander López",
+              "side": "home"
+            },
+            {
+              "minute": "25'",
+              "player": "Joshua Navarro",
+              "side": "home"
+            },
+            {
+              "minute": "27'",
+              "player": "Jeikel Venegas",
+              "side": "away"
+            },
+            {
+              "minute": "31'",
+              "player": "Joshua Navarro",
+              "side": "home"
+            },
+            {
+              "minute": "54'",
+              "player": "Yosel Piedra",
+              "side": "away"
+            },
+            {
+              "minute": "80'",
+              "player": "Roberto Córdoba",
+              "side": "away",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-10-20T02:00Z",
+          "round": 12,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "1'",
+              "player": "Doryan Rodríguez",
+              "side": "away"
+            },
+            {
+              "minute": "15'",
+              "player": "Ian Fernández",
+              "side": "home"
+            },
+            {
+              "minute": "86'",
+              "player": "Doryan Rodríguez",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-24T02:00Z",
+          "round": 13,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "2"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "4"
+          },
+          "goals": [
+            {
+              "minute": "31'",
+              "player": "Mayron George",
+              "side": "away"
+            },
+            {
+              "minute": "45'+1'",
+              "player": "Deyver Vega",
+              "side": "home"
+            },
+            {
+              "minute": "57'",
+              "player": "Mayron George",
+              "side": "away"
+            },
+            {
+              "minute": "61'",
+              "player": "Mayron George",
+              "side": "away"
+            },
+            {
+              "minute": "90'+2'",
+              "player": "Josimar Méndez",
+              "side": "away"
+            },
+            {
+              "minute": "90'+5'",
+              "player": "Raúl López",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-25T00:00Z",
+          "round": 13,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "3"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "31'",
+              "player": "Érick Torres",
+              "side": "away"
+            },
+            {
+              "minute": "72'",
+              "player": "Kevin Cabezas",
+              "side": "home"
+            },
+            {
+              "minute": "75'",
+              "player": "Wilson Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "90'",
+              "player": "Pablo Álvarez",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-25T02:00Z",
+          "round": 13,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "3"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "1'",
+              "player": "Nick Bennette",
+              "side": "home"
+            },
+            {
+              "minute": "52'",
+              "player": "Allan Cruz",
+              "side": "home"
+            },
+            {
+              "minute": "62'",
+              "player": "Geancarlo Castro",
+              "side": "away"
+            },
+            {
+              "minute": "73'",
+              "player": "Elías Aguilar",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-10-25T22:00Z",
+          "round": 13,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "2"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "39'",
+              "player": "Kenneth Cerdas",
+              "side": "home"
+            },
+            {
+              "minute": "43'",
+              "player": "Raúl Vidal",
+              "side": "home"
+            },
+            {
+              "minute": "69'",
+              "player": "Mariano Torres",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-26T00:00Z",
+          "round": 13,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "90'+4'",
+              "player": "Anthony Hernández",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-31T00:00Z",
+          "round": 14,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "2"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "30'",
+              "player": "Joel Campbell",
+              "side": "home"
+            },
+            {
+              "minute": "42'",
+              "player": "Elian Morales",
+              "side": "away"
+            },
+            {
+              "minute": "78'",
+              "player": "Fabricio Alemán",
+              "side": "home"
+            },
+            {
+              "minute": "84'",
+              "player": "Johan Venegas",
+              "side": "away"
+            },
+            {
+              "minute": "89'",
+              "player": "José Arturo Tello",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-31T02:00Z",
+          "round": 14,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "68'",
+              "player": "Doryan Rodríguez",
+              "side": "away"
+            },
+            {
+              "minute": "82'",
+              "player": "José Alvarado",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-01T02:00Z",
+          "round": 14,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "1"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "90'+7'",
+              "player": "Renzo Carballo",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-01T17:00Z",
+          "round": 14,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "3"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "10'",
+              "player": "Alonso Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "19'",
+              "player": "Diego Mesén",
+              "side": "home"
+            },
+            {
+              "minute": "86'",
+              "player": "Douglas López",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-01T22:00Z",
+          "round": 14,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "0"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "0"
+          },
+          "goals": []
+        },
+        {
+          "date": "2026-11-04T01:00Z",
+          "round": 15,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "3"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "33'",
+              "player": "Alexander López",
+              "side": "home"
+            },
+            {
+              "minute": "38'",
+              "player": "Randy Ramírez",
+              "side": "home"
+            },
+            {
+              "minute": "40'",
+              "player": "Josimar Méndez",
+              "side": "home"
+            },
+            {
+              "minute": "45'+3'",
+              "player": "Allan Fallas",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05T00:00Z",
+          "round": 15,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "0"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "28'",
+              "player": "Raúl Vidal",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05T02:00Z",
+          "round": 15,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "4"
+          },
+          "goals": [
+            {
+              "minute": "24'",
+              "player": "Yeison Molina",
+              "side": "home",
+              "og": true
+            },
+            {
+              "minute": "25'",
+              "player": "Ronaldo Cisneros",
+              "side": "away"
+            },
+            {
+              "minute": "77'",
+              "player": "Ángel Zaldívar",
+              "side": "away"
+            },
+            {
+              "minute": "90'+3'",
+              "player": "Juanpi",
+              "side": "away"
+            },
+            {
+              "minute": "90'+5'",
+              "player": "Juanpi",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-05T23:00Z",
+          "round": 15,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "11'",
+              "player": "Érick Torres",
+              "side": "home"
+            },
+            {
+              "minute": "79'",
+              "player": "José González",
+              "side": "away",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-11-06T02:00Z",
+          "round": 15,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "0"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "13'",
+              "player": "Newton Williams",
+              "side": "away"
+            },
+            {
+              "minute": "79'",
+              "player": "Joseph Mora",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-08T00:00Z",
+          "round": 16,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "66'",
+              "player": "Wílber Rentería",
+              "side": "away",
+              "pen": true
+            },
+            {
+              "minute": "90'+3'",
+              "player": "Raúl Vidal",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-08T02:00Z",
+          "round": 16,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "2"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "57'",
+              "player": "Kenyel Michel",
+              "side": "home"
+            },
+            {
+              "minute": "88'",
+              "player": "Ángel Zaldívar",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-08T17:00Z",
+          "round": 16,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "4"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "13'",
+              "player": "Manuel Morán",
+              "side": "home"
+            },
+            {
+              "minute": "20'",
+              "player": "Alonso Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "23'",
+              "player": "Alonso Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "73'",
+              "player": "Danilo Pimpinati",
+              "side": "away"
+            },
+            {
+              "minute": "77'",
+              "player": "Mauricio Villalobos",
+              "side": "home"
+            },
+            {
+              "minute": "90'+3'",
+              "player": "Danilo Pimpinati",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-08T22:00Z",
+          "round": 16,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "2"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "48'",
+              "player": "Gerson Torres",
+              "side": "home"
+            },
+            {
+              "minute": "59'",
+              "player": "Dariel Castrillo",
+              "side": "away"
+            },
+            {
+              "minute": "87'",
+              "player": "David Guzmán",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-09T00:30Z",
+          "round": 16,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "1"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "18'",
+              "player": "Keyner Brown",
+              "side": "home"
+            },
+            {
+              "minute": "64'",
+              "player": "Randy Vega",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21T02:00Z",
+          "round": 17,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "2"
+          },
+          "away": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "17'",
+              "player": "Raúl Vidal",
+              "side": "away"
+            },
+            {
+              "minute": "35'",
+              "player": "Raúl Vidal",
+              "side": "away"
+            },
+            {
+              "minute": "51'",
+              "player": "Roberto Córdoba",
+              "side": "home",
+              "og": true
+            },
+            {
+              "minute": "83'",
+              "player": "Greivin Fonseca",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21T23:30Z",
+          "round": 17,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "2"
+          },
+          "away": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "44'",
+              "player": "Allan Cruz",
+              "side": "away"
+            },
+            {
+              "minute": "49'",
+              "player": "Dariel Castrillo",
+              "side": "home"
+            },
+            {
+              "minute": "68'",
+              "player": "Doryan Rodríguez",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-22T02:00Z",
+          "round": 17,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "1"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "3"
+          },
+          "goals": [
+            {
+              "minute": "2'",
+              "player": "Luis Paradela",
+              "side": "away"
+            },
+            {
+              "minute": "36'",
+              "player": "Andrey Soto",
+              "side": "away"
+            },
+            {
+              "minute": "41'",
+              "player": "William Fernández",
+              "side": "home"
+            },
+            {
+              "minute": "68'",
+              "player": "Luis Paradela",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-22T22:00Z",
+          "round": 17,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "2"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "4"
+          },
+          "goals": [
+            {
+              "minute": "5'",
+              "player": "Joshua Navarro",
+              "side": "away"
+            },
+            {
+              "minute": "37'",
+              "player": "Marcos Ureña",
+              "side": "away"
+            },
+            {
+              "minute": "46'",
+              "player": "Joshua Navarro",
+              "side": "away"
+            },
+            {
+              "minute": "52'",
+              "player": "Carlos Martínez",
+              "side": "home"
+            },
+            {
+              "minute": "63'",
+              "player": "Wilmer Azofeifa",
+              "side": "home"
+            },
+            {
+              "minute": "86'",
+              "player": "Eduardo Pastrana",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-24T02:00Z",
+          "round": 17,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "2"
+          },
+          "goals": [
+            {
+              "minute": "45'+3'",
+              "player": "Yeison Molina",
+              "side": "home"
+            },
+            {
+              "minute": "61'",
+              "player": "Manuel Morán",
+              "side": "away"
+            },
+            {
+              "minute": "69'",
+              "player": "Juan Carlos Gaete",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28T02:00Z",
+          "round": 18,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Herediano",
+            "abbr": "HER",
+            "score": "2"
+          },
+          "away": {
+            "name": "Escorpiones Belén",
+            "abbr": "BEL",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "45'+2'",
+              "player": "Danilo Pimpinati",
+              "side": "away"
+            },
+            {
+              "minute": "61'",
+              "player": "Elías Aguilar",
+              "side": "home"
+            },
+            {
+              "minute": "85'",
+              "player": "Fernando Lesme",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29T01:00Z",
+          "round": 18,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "3"
+          },
+          "away": {
+            "name": "Inter de San Carlos",
+            "abbr": "ISC",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "14'",
+              "player": "Fidel Escobar",
+              "side": "home"
+            },
+            {
+              "minute": "32'",
+              "player": "Joel Campbell",
+              "side": "away",
+              "pen": true
+            },
+            {
+              "minute": "45'+4'",
+              "player": "Mariano Torres",
+              "side": "home"
+            },
+            {
+              "minute": "52'",
+              "player": "Kendall Waston",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29T01:00Z",
+          "round": 18,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "2"
+          },
+          "away": {
+            "name": "Pérez Zeledón",
+            "abbr": "ZEL",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "20'",
+              "player": "Alonso Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "67'",
+              "player": "Diego Mesén",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29T01:00Z",
+          "round": 18,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "2"
+          },
+          "away": {
+            "name": "Puntarenas FC",
+            "abbr": "PUN",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "21'",
+              "player": "Eduardo Pastrana",
+              "side": "home"
+            },
+            {
+              "minute": "63'",
+              "player": "Josimar Méndez",
+              "side": "home"
+            },
+            {
+              "minute": "89'",
+              "player": "Krisler Villalobos",
+              "side": "away"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29T01:00Z",
+          "round": 18,
+          "stage": "regular",
+          "leg": null,
+          "home": {
+            "name": "AD San Carlos",
+            "abbr": "ADSC",
+            "score": "1"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "goals": [
+            {
+              "minute": "29'",
+              "player": "Creichel Pérez",
+              "side": "away"
+            },
+            {
+              "minute": "71'",
+              "player": "Brian Martínez",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10T02:00Z",
+          "round": null,
+          "stage": "semifinal",
+          "leg": 1,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "away": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "72'",
+              "player": "Kenyel Michel",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11T02:00Z",
+          "round": null,
+          "stage": "semifinal",
+          "leg": 1,
+          "home": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "0"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "0"
+          },
+          "goals": []
+        },
+        {
+          "date": "2026-12-13T02:00Z",
+          "round": null,
+          "stage": "semifinal",
+          "leg": 2,
+          "home": {
+            "name": "Saprissa",
+            "abbr": "SAP",
+            "score": "1"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "34'",
+              "player": "Newton Williams",
+              "side": "home"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13T17:00Z",
+          "round": null,
+          "stage": "semifinal",
+          "leg": 2,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "0"
+          },
+          "away": {
+            "name": "Sporting San José",
+            "abbr": "SSJ",
+            "score": "0"
+          },
+          "goals": []
+        },
+        {
+          "date": "2026-12-24T02:00Z",
+          "round": null,
+          "stage": "final",
+          "leg": 1,
+          "home": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "1"
+          },
+          "away": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "71'",
+              "player": "Ronaldo Cisneros",
+              "side": "home",
+              "pen": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27T02:00Z",
+          "round": null,
+          "stage": "final",
+          "leg": 2,
+          "home": {
+            "name": "Cartaginés",
+            "abbr": "CAR",
+            "score": "3"
+          },
+          "away": {
+            "name": "Alajuelense",
+            "abbr": "ALA",
+            "score": "0"
+          },
+          "goals": [
+            {
+              "minute": "35'",
+              "player": "José González",
+              "side": "home",
+              "pen": true
+            },
+            {
+              "minute": "54'",
+              "player": "Alonso Hernández",
+              "side": "home"
+            },
+            {
+              "minute": "90'+3'",
+              "player": "Bernald Alfaro",
+              "side": "home"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "oldTournaments": [
     {
       "torneo": "Clausura 2026",
