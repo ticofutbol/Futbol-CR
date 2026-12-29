@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-28T21:43:59.824Z",
-  "lastSuccessAt": "2026-12-28T21:43:59.824Z",
+  "generatedAt": "2026-12-29T19:16:09.911Z",
+  "lastSuccessAt": "2026-12-29T19:16:09.911Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-28T21:43:58.530Z",
+    "updatedAt": "2026-12-29T19:16:08.105Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-28T21:43:58.530Z",
+    "updatedAt": "2026-12-29T19:16:08.105Z",
     "stale": false
   },
   "playoffs": {
@@ -5304,7 +5304,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-28T21:43:59.600Z",
+    "updatedAt": "2026-12-29T19:16:09.559Z",
     "stale": false
   },
   "upcoming": {
@@ -6208,7 +6208,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-28T21:43:59.372Z",
+    "updatedAt": "2026-12-29T19:16:09.085Z",
     "stale": false
   },
   "scorers": {
@@ -7052,7 +7052,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-28T21:43:59.602Z",
+    "updatedAt": "2026-12-29T19:16:09.574Z",
     "stale": false
   },
   "assists": {
@@ -8801,7 +8801,7 @@
             "jersey": "10",
             "name": "Kenneth Cerdas",
             "position": "M",
-            "age": 30,
+            "age": 31,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 2,
@@ -10928,7 +10928,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-28T21:43:59.819Z",
+    "updatedAt": "2026-12-29T19:16:09.904Z",
     "stale": false
   },
   "coaches": {
@@ -11296,7 +11296,7 @@
   "archives": [
     {
       "torneo": "Apertura 2026",
-      "guardado": "2026-12-28T21:43:59.822Z",
+      "guardado": "2026-12-29T19:16:09.909Z",
       "campeon": {
         "id": "7239",
         "name": "Cartaginés",
