@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-30T05:07:51.521Z",
-  "lastSuccessAt": "2026-12-30T05:07:51.521Z",
+  "generatedAt": "2026-12-30T05:08:26.970Z",
+  "lastSuccessAt": "2026-12-30T05:08:26.971Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-30T05:07:49.485Z",
+    "updatedAt": "2026-12-30T05:08:26.197Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-30T05:07:49.485Z",
+    "updatedAt": "2026-12-30T05:08:26.197Z",
     "stale": false
   },
   "playoffs": {
@@ -5354,7 +5354,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-30T05:07:51.219Z",
+    "updatedAt": "2026-12-30T05:08:26.790Z",
     "stale": false
   },
   "upcoming": {
@@ -6258,7 +6258,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-30T05:07:50.684Z",
+    "updatedAt": "2026-12-30T05:08:26.574Z",
     "stale": false
   },
   "scorers": {
@@ -7102,7 +7102,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-30T05:07:51.224Z",
+    "updatedAt": "2026-12-30T05:08:26.793Z",
     "stale": false
   },
   "assists": {
@@ -10978,7 +10978,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-30T05:07:51.514Z",
+    "updatedAt": "2026-12-30T05:08:26.965Z",
     "stale": false
   },
   "coaches": {
