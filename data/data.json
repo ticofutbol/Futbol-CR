@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-30T05:08:26.970Z",
-  "lastSuccessAt": "2026-12-30T05:08:26.971Z",
+  "generatedAt": "2026-12-30T18:46:46.695Z",
+  "lastSuccessAt": "2026-12-30T18:46:46.695Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-30T05:08:26.197Z",
+    "updatedAt": "2026-12-30T18:46:45.613Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-30T05:08:26.197Z",
+    "updatedAt": "2026-12-30T18:46:45.613Z",
     "stale": false
   },
   "playoffs": {
@@ -5354,7 +5354,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-30T05:08:26.790Z",
+    "updatedAt": "2026-12-30T18:46:46.512Z",
     "stale": false
   },
   "upcoming": {
@@ -6258,7 +6258,7 @@
         "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-30T05:08:26.574Z",
+    "updatedAt": "2026-12-30T18:46:46.325Z",
     "stale": false
   },
   "scorers": {
@@ -7102,7 +7102,7 @@
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-30T05:08:26.793Z",
+    "updatedAt": "2026-12-30T18:46:46.516Z",
     "stale": false
   },
   "assists": {
@@ -9894,7 +9894,7 @@
             "jersey": "99",
             "name": "Keyner Brown",
             "position": "D",
-            "age": 34,
+            "age": 35,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 2,
@@ -10978,7 +10978,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-30T05:08:26.965Z",
+    "updatedAt": "2026-12-30T18:46:46.689Z",
     "stale": false
   },
   "coaches": {
