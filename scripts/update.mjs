@@ -361,12 +361,12 @@ function topScorerText(rows = []) {
   return `${top.length > 1 ? `${top.slice(0, -1).join(', ')} y ${top.at(-1)}` : top[0]} (${rows[0].goals})`;
 }
 
-// Al terminar la final, el torneo se guarda completo en data/archivo/. La primera vez, además,
+// Cuando hay campeón (final o Gran Final), el torneo se guarda completo en data/archivo/. La primera vez, además,
 // su campeón se agrega a data/campeones.json y suma un título en data/history.json.
 async function archiveTournament({ name, standings, playoffs, scorers, assists, matches }) {
-  const final = playoffs.final;
-  const champion = final.teams.find(t => t.id === final.winner);
-  const runnerUp = final.teams.find(t => t.id !== final.winner);
+  const decider = playoffs.grandFinal ?? playoffs.final; // la Gran Final, si se jugó
+  const champion = decider.teams.find(t => t.id === playoffs.champion);
+  const runnerUp = decider.teams.find(t => t.id !== playoffs.champion);
   const file = new URL(`${name.toLowerCase().replace(/\s+/g, '-')}.json`, ARCHIVE_DIR);
   const isNew = !(await readJson(file, null));
   await mkdir(ARCHIVE_DIR, { recursive: true });
@@ -518,7 +518,7 @@ async function main() {
   // Tabla acumulada: solo tiene sentido cuando ya empezó el Clausura (antes es igual a la del Apertura).
   const accumulated = tables?.Clausura ? { rows: accumulatedTable(tables.Apertura.rows, tables.Clausura.rows), year: seasonYear() } : null;
 
-  if (playoffs?.final?.winner) {
+  if (playoffs?.champion) {
     const year = tournament === 'Clausura' ? seasonYear() + 1 : seasonYear();
     const all = [...(results?.all ?? [])].sort((a, b) => a.date.localeCompare(b.date));
     await archiveTournament({ name: `${tournament} ${year}`, standings, playoffs, scorers, assists, matches: all });

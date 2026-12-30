@@ -5,7 +5,7 @@
 export function phaseOf(text = '') {
   return {
     tournament: /clausura/i.test(text) ? 'Clausura' : 'Apertura',
-    stage: /semifinal/i.test(text) ? 'semifinal' : /final/i.test(text) ? 'final' : 'regular',
+    stage: /semifinal/i.test(text) ? 'semifinal' : /grand/i.test(text) ? 'granfinal' : /final/i.test(text) ? 'final' : 'regular',
   };
 }
 
@@ -22,6 +22,8 @@ export function currentTournament(played, upcoming, now = Date.now()) {
 }
 
 // Llaves de la fase final. Antes de que empiece, se proyectan con la tabla actual: 1.º vs 4.º y 2.º vs 3.º.
+// Si el 1.º de la fase regular no gana la final, juega la Gran Final contra el ganador de la final;
+// `champion` es el ganador de la Gran Final o, si no hace falta, el de la final.
 export function buildPlayoffs(matches, standingsRows = []) {
   const seed = new Map(standingsRows.map((r, i) => [r.id, i + 1]));
   const teamOf = new Map(standingsRows.map(r => [r.id, r]));
@@ -54,7 +56,14 @@ export function buildPlayoffs(matches, standingsRows = []) {
   const all = [...series.values()].map(toSeries);
   const semis = all.filter(s => s.stage === 'semifinal').sort((x, y) => (x.teams[0].seed ?? 99) - (y.teams[0].seed ?? 99));
   const final = all.find(s => s.stage === 'final') ?? null;
-  if (semis.length || final) return { projected: false, semis, final };
+  const grandFinal = all.find(s => s.stage === 'granfinal') ?? null;
+  // Una llave empatada en el global se define en penales: ESPN no siempre lo dice, pero el que avanzó aparece en la siguiente.
+  const nextOf = { semifinal: final, final: grandFinal };
+  for (const s of all) if (!s.winner && nextOf[s.stage]) s.winner = s.teams.find(t => nextOf[s.stage].teams.some(n => n.id === t.id))?.id ?? null;
+  const leader = standingsRows[0]?.id;
+  const needsGrand = !!grandFinal || (!!final?.winner && final.winner !== leader);
+  const champion = needsGrand ? grandFinal?.winner ?? null : final?.winner ?? null;
+  if (semis.length || final) return { projected: false, semis, final, grandFinal, needsGrand, champion };
   const pick = n => { const r = standingsRows[n - 1]; return r && { id: r.id, name: r.name, short: r.short, abbr: r.abbr, logo: teamOf.get(r.id)?.logo, seed: n, aggregate: null }; };
   return {
     projected: true,

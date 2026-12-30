@@ -195,7 +195,7 @@ function goalList(m) {
   return (items ? `<ul class="goal-list">${items}</ul>` : '') + (m.note ? `<p class="match-note">${esc(m.note)}</p>` : '');
 }
 
-const STAGE_NAMES = { semifinal: 'Semifinal', final: 'Final' };
+const STAGE_NAMES = { semifinal: 'Semifinal', final: 'Final', granfinal: 'Gran Final' };
 const LEG_NAMES = { 1: 'Ida', 2: 'Vuelta' };
 const stageChip = m => STAGE_NAMES[m.stage]
   ? `<span class="stage-chip">${STAGE_NAMES[m.stage]}${LEG_NAMES[m.leg] ? ` · ${LEG_NAMES[m.leg]}` : ''}</span>` : '';
@@ -226,14 +226,18 @@ function bracketSection(po) {
   const semis = po.semis.map((sr, i) => seriesBox(sr, `Semifinal ${i + 1}`)).join('');
   const final = po.final ? seriesBox(po.final, 'Final')
     : `<div class="series pending"><span class="s-title">Final</span><p class="muted">Ganador semifinal 1 vs ganador semifinal 2</p></div>`;
-  const champ = po.final?.winner && po.final.teams.find(t => t.id === po.final.winner);
+  const grand = po.grandFinal ? seriesBox(po.grandFinal, 'Gran Final')
+    : po.needsGrand ? `<div class="series pending"><span class="s-title">Gran Final</span><p class="muted">Ganador de la final vs 1.º de la fase regular</p></div>` : '';
+  // Archivos viejos no traen `champion`: ahí el campeón es el ganador de la final.
+  const champId = 'champion' in po ? po.champion : po.final?.winner;
+  const champ = champId && [po.grandFinal, po.final].flatMap(s => s?.teams ?? []).find(t => t.id === champId);
   return `
     ${champ ? `<div class="champion">${logo(champ, 40)}<div><span class="kicker">Campeón</span><strong>${esc(champ.name)}</strong></div></div>` : ''}
     <div class="bracket">
       <div class="br-col">${semis}</div>
-      <div class="br-col br-final">${final}</div>
+      <div class="br-col br-final">${final}${grand}</div>
     </div>
-    <p class="note">${po.projected ? '<b>Si el torneo terminara hoy.</b> ' : ''}Clasifican los 4 primeros de la fase regular: 1.º contra 4.º y 2.º contra 3.º, a ida y vuelta, y el mejor ubicado cierra de local. La final también es a ida y vuelta.</p>`;
+    <p class="note">${po.projected ? '<b>Si el torneo terminara hoy.</b> ' : ''}Clasifican los 4 primeros de la fase regular: 1.º contra 4.º y 2.º contra 3.º, a ida y vuelta, y el mejor ubicado cierra de local. La final también es a ida y vuelta. Si el 1.º de la fase regular no gana la final, juega la Gran Final contra el ganador.</p>`;
 }
 
 /* ---------- Tabla acumulada ---------- */
