@@ -1984,5 +1984,21 @@
       "team": "Alajuelense",
       "type": "Goal"
     }
+  ],
+  "401955589": [
+    {
+      "minute": "43'",
+      "playerId": "35147",
+      "player": "Mariano Torres",
+      "team": "Saprissa",
+      "type": "Goal"
+    },
+    {
+      "minute": "77'",
+      "playerId": "256555",
+      "player": "Bernald Alfaro",
+      "team": "Cartaginés",
+      "type": "Goal"
+    }
   ]
 }
