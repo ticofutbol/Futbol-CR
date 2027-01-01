@@ -1,7 +1,7 @@
 {
   "source": "ESPN (site.api.espn.com, liga crc.1)",
-  "generatedAt": "2026-12-31T19:08:17.556Z",
-  "lastSuccessAt": "2026-12-31T19:08:17.556Z",
+  "generatedAt": "2027-01-01T19:08:16.592Z",
+  "lastSuccessAt": "2027-01-01T19:08:16.592Z",
   "warnings": [],
   "standings": {
     "league": "Costa Rican Primera Division",
@@ -169,7 +169,7 @@
         "pts": 11
       }
     ],
-    "updatedAt": "2026-12-31T19:08:15.412Z",
+    "updatedAt": "2027-01-01T19:08:15.458Z",
     "stale": false
   },
   "tables": {
@@ -341,7 +341,7 @@
       ]
     },
     "Clausura": null,
-    "updatedAt": "2026-12-31T19:08:15.412Z",
+    "updatedAt": "2027-01-01T19:08:15.458Z",
     "stale": false
   },
   "playoffs": {
@@ -1613,7 +1613,7 @@
           },
           {
             "minute": "68'",
-            "player": "Doryan Rodríguez",
+            "player": "Doryan Rodriguez",
             "side": "home"
           }
         ]
@@ -1890,7 +1890,7 @@
         "goals": [
           {
             "minute": "66'",
-            "player": "Wílber Rentería",
+            "player": "Wilber Renteria",
             "side": "away",
             "pen": true
           },
@@ -2271,7 +2271,7 @@
         "goals": [
           {
             "minute": "68'",
-            "player": "Doryan Rodríguez",
+            "player": "Doryan Rodriguez",
             "side": "away"
           },
           {
@@ -2614,7 +2614,7 @@
         "goals": [
           {
             "minute": "1'",
-            "player": "Doryan Rodríguez",
+            "player": "Doryan Rodriguez",
             "side": "away"
           },
           {
@@ -2624,7 +2624,7 @@
           },
           {
             "minute": "86'",
-            "player": "Doryan Rodríguez",
+            "player": "Doryan Rodriguez",
             "side": "away"
           }
         ]
@@ -2722,7 +2722,7 @@
         "goals": [
           {
             "minute": "69'",
-            "player": "Daniel González",
+            "player": "Daniel Alberto González Pérez",
             "side": "away"
           },
           {
@@ -3231,7 +3231,7 @@
         "goals": [
           {
             "minute": "43'",
-            "player": "Joaquín Aguirre",
+            "player": "Joaquin Aguirre",
             "side": "away"
           },
           {
@@ -4138,7 +4138,7 @@
           },
           {
             "minute": "49'",
-            "player": "Elián Quesada",
+            "player": "Elián Quesada Thorn",
             "side": "home"
           }
         ]
@@ -4391,7 +4391,7 @@
         "goals": [
           {
             "minute": "81'",
-            "player": "Doryan Rodríguez",
+            "player": "Doryan Rodriguez",
             "side": "home"
           }
         ]
@@ -4560,7 +4560,7 @@
         "goals": [
           {
             "minute": "28'",
-            "player": "Doryan Rodríguez",
+            "player": "Doryan Rodriguez",
             "side": "away"
           },
           {
@@ -5393,7 +5393,7 @@
         ]
       }
     },
-    "updatedAt": "2026-12-31T19:08:17.131Z",
+    "updatedAt": "2027-01-01T19:08:16.397Z",
     "stale": false
   },
   "upcoming": {
@@ -6267,9 +6267,149 @@
         "stage": "regular",
         "leg": null,
         "seriesWinner": null
+      },
+      {
+        "id": "401938415",
+        "date": "2027-02-14T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Carlos Ugalde Álvarez",
+        "home": {
+          "id": "859",
+          "name": "AD San Carlos",
+          "short": "San Carlos",
+          "abbr": "ADSC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "7239",
+          "name": "Cartaginés",
+          "short": "Cartaginés",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938413",
+        "date": "2027-02-14T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Alejandro Morera Soto",
+        "home": {
+          "id": "2057",
+          "name": "Alajuelense",
+          "short": "Alajuelense",
+          "abbr": "ALA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "862",
+          "name": "Herediano",
+          "short": "Herediano",
+          "abbr": "HER",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/862.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938412",
+        "date": "2027-02-14T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Municipal de Pérez Zeledón",
+        "home": {
+          "id": "7234",
+          "name": "Pérez Zeledón",
+          "short": "Pérez Zeledón",
+          "abbr": "ZEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "132447",
+          "name": "Escorpiones Belén",
+          "short": "Belén",
+          "abbr": "BEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132447.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938414",
+        "date": "2027-02-14T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Ricardo Saprissa",
+        "home": {
+          "id": "858",
+          "name": "Saprissa",
+          "short": "Saprissa",
+          "abbr": "SAP",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "131790",
+          "name": "Inter de San Carlos",
+          "short": "San Carlos",
+          "abbr": "ISC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
+      },
+      {
+        "id": "401938411",
+        "date": "2027-02-14T20:00Z",
+        "state": "pre",
+        "completed": false,
+        "statusText": "TBD",
+        "venue": "Estadio Puente Piedra",
+        "home": {
+          "id": "20705",
+          "name": "Sporting San José",
+          "short": "Spr. San José",
+          "abbr": "SSJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
+          "score": "0"
+        },
+        "away": {
+          "id": "7237",
+          "name": "Puntarenas FC",
+          "short": "Puntarenas",
+          "abbr": "PUN",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
+          "score": "0"
+        },
+        "tournament": "Clausura",
+        "stage": "regular",
+        "leg": null,
+        "seriesWinner": null
       }
     ],
-    "updatedAt": "2026-12-31T19:08:16.432Z",
+    "updatedAt": "2027-01-01T19:08:16.166Z",
     "stale": false
   },
   "scorers": {
@@ -6314,7 +6454,7 @@
       },
       {
         "playerId": "328392",
-        "player": "Doryan Rodríguez",
+        "player": "Doryan Rodriguez",
         "team": "Puntarenas FC",
         "goals": 6,
         "penalties": 0
@@ -6414,7 +6554,7 @@
       },
       {
         "playerId": "328392",
-        "player": "Doryan Rodríguez",
+        "player": "Doryan Rodriguez",
         "team": "Puntarenas FC",
         "goals": 6,
         "penalties": 0
@@ -6827,7 +6967,7 @@
       },
       {
         "playerId": "3097949",
-        "player": "Daniel González",
+        "player": "Daniel Alberto González Pérez",
         "team": "Herediano",
         "goals": 1,
         "penalties": 0
@@ -6848,7 +6988,7 @@
       },
       {
         "playerId": "350672",
-        "player": "Elián Quesada",
+        "player": "Elián Quesada Thorn",
         "team": "Pérez Zeledón",
         "goals": 1,
         "penalties": 0
@@ -6918,7 +7058,7 @@
       },
       {
         "playerId": "194438",
-        "player": "Joaquín Aguirre",
+        "player": "Joaquin Aguirre",
         "team": "Pérez Zeledón",
         "goals": 1,
         "penalties": 0
@@ -7107,13 +7247,13 @@
       },
       {
         "playerId": "157487",
-        "player": "Wílber Rentería",
+        "player": "Wilber Renteria",
         "team": "Pérez Zeledón",
         "goals": 1,
         "penalties": 1
       }
     ],
-    "updatedAt": "2026-12-31T19:08:17.170Z",
+    "updatedAt": "2027-01-01T19:08:16.400Z",
     "stale": false
   },
   "assists": {
@@ -7266,7 +7406,7 @@
             "jersey": "4",
             "name": "Kendall Waston",
             "position": "D",
-            "age": 38,
+            "age": 39,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 2,
@@ -7310,7 +7450,7 @@
             "assists": 0
           },
           {
-            "id": "335998",
+            "id": "tm-gerald-taylor",
             "jersey": "17",
             "name": "Gerald Taylor",
             "position": "D",
@@ -7319,6 +7459,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -7599,6 +7740,18 @@
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
+            "penalties": 0,
+            "assists": 0
+          },
+          {
+            "id": "291026",
+            "jersey": null,
+            "name": "Fabricio Alemán",
+            "position": "F",
+            "age": 23,
+            "country": "Costa Rica",
+            "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+            "goals": 1,
             "penalties": 0,
             "assists": 0
           }
@@ -7949,7 +8102,7 @@
             "jersey": "29",
             "name": "Nicolás Vargas",
             "position": "F",
-            "age": 33,
+            "age": 20,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -8108,7 +8261,7 @@
             "assists": 1
           },
           {
-            "id": "147023",
+            "id": "tm-christopher-meneses",
             "jersey": null,
             "name": "Christopher Meneses",
             "position": "D",
@@ -8117,6 +8270,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -8168,7 +8322,7 @@
             "assists": 2
           },
           {
-            "id": "3099933",
+            "id": "tm-anderson-barboza",
             "jersey": "24",
             "name": "Anderson Barboza",
             "position": "M",
@@ -8177,6 +8331,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -8192,7 +8347,7 @@
             "assists": 2
           },
           {
-            "id": "212592",
+            "id": "tm-mayron-george",
             "jersey": "9",
             "name": "Mayron George",
             "position": "F",
@@ -8201,6 +8356,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 4,
             "penalties": 1,
+            "added": true,
             "assists": 3
           },
           {
@@ -8265,19 +8421,20 @@
             "assists": 3
           },
           {
-            "id": "404051",
+            "id": "tm-kaden-farrier",
             "jersey": "25",
             "name": "Kaden Farrier",
             "position": "F",
-            "age": 18,
+            "age": 17,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "tm-joshua-navarro",
+            "id": "320433",
             "jersey": "28",
             "name": "Joshua Navarro",
             "position": "F",
@@ -8286,7 +8443,6 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 6,
             "penalties": 0,
-            "added": true,
             "assists": 2
           }
         ]
@@ -8322,15 +8478,16 @@
             "assists": 0
           },
           {
-            "id": "407892",
+            "id": "tm-deylan-paz",
             "jersey": "2",
             "name": "Deylan Paz",
             "position": "D",
-            "age": 22,
+            "age": 21,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -8493,6 +8650,18 @@
             "assists": 1
           },
           {
+            "id": "350672",
+            "jersey": null,
+            "name": "Elián Quesada Thorn",
+            "position": "D",
+            "age": 21,
+            "country": "Costa Rica",
+            "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+            "goals": 1,
+            "penalties": 0,
+            "assists": 0
+          },
+          {
             "id": "183102",
             "jersey": "5",
             "name": "Celso Borges",
@@ -8651,7 +8820,7 @@
             "jersey": "39",
             "name": "Esteban Cruz",
             "position": "F",
-            "age": 21,
+            "age": 20,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -8682,6 +8851,18 @@
             "penalties": 0,
             "added": true,
             "assists": 1
+          },
+          {
+            "id": "328392",
+            "jersey": null,
+            "name": "Doryan Rodriguez",
+            "position": "F",
+            "age": 23,
+            "country": "Costa Rica",
+            "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+            "goals": 6,
+            "penalties": 0,
+            "assists": 0
           }
         ]
       },
@@ -8950,7 +9131,7 @@
             "assists": 0
           },
           {
-            "id": "159210",
+            "id": "tm-jorman-aguilar",
             "jersey": "18",
             "name": "Jorman Aguilar",
             "position": "F",
@@ -8959,6 +9140,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
             "goals": 1,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9042,7 +9224,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7237.png",
         "players": [
           {
-            "id": "3109075",
+            "id": "tm-daniel-rojas",
             "jersey": "35",
             "name": "Daniel Rojas",
             "position": "G",
@@ -9051,6 +9233,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9067,7 +9250,7 @@
             "assists": 0
           },
           {
-            "id": "265892",
+            "id": "tm-walter-cortes",
             "jersey": "2",
             "name": "Walter Cortés",
             "position": "D",
@@ -9076,6 +9259,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -9127,7 +9311,7 @@
             "assists": 1
           },
           {
-            "id": "378892",
+            "id": "tm-kliver-gomez",
             "jersey": "25",
             "name": "Kliver Gómez",
             "position": "D",
@@ -9136,6 +9320,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -9223,7 +9408,7 @@
             "assists": 0
           },
           {
-            "id": "378896",
+            "id": "tm-berny-segura",
             "jersey": "20",
             "name": "Berny Segura",
             "position": "M",
@@ -9232,6 +9417,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9259,7 +9445,7 @@
             "assists": 0
           },
           {
-            "id": "3099990",
+            "id": "tm-jaret-hernandez",
             "jersey": "50",
             "name": "Jaret Hernández",
             "position": "M",
@@ -9268,6 +9454,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9319,7 +9506,7 @@
             "assists": 0
           },
           {
-            "id": "328392",
+            "id": "tm-doryan-rodriguez",
             "jersey": "21",
             "name": "Doryan Rodríguez",
             "position": "F",
@@ -9328,6 +9515,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 6,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -9343,7 +9531,7 @@
             "assists": 1
           },
           {
-            "id": "310826",
+            "id": "tm-jordy-hernandez",
             "jersey": "26",
             "name": "Jordy Hernández",
             "position": "F",
@@ -9352,6 +9540,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9428,7 +9617,7 @@
             "assists": 0
           },
           {
-            "id": "400636",
+            "id": "tm-berny-rojas",
             "jersey": "22",
             "name": "Berny Rojas",
             "position": "G",
@@ -9437,6 +9626,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9716,7 +9906,7 @@
             "assists": 0
           },
           {
-            "id": "291026",
+            "id": "tm-fabricio-aleman",
             "jersey": "31",
             "name": "Fabricio Alemán",
             "position": "F",
@@ -9725,6 +9915,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 1,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9764,15 +9955,16 @@
             "assists": 0
           },
           {
-            "id": "399115",
+            "id": "tm-randy-vega",
             "jersey": "50",
             "name": "Randy Vega",
             "position": "F",
-            "age": 25,
+            "age": 24,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 2,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -9820,7 +10012,7 @@
             "assists": 0
           },
           {
-            "id": "159308",
+            "id": "tm-anthony-walker",
             "jersey": "92",
             "name": "Anthony Walker",
             "position": "G",
@@ -9829,10 +10021,11 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "370139",
+            "id": "tm-haxzel-quiros",
             "jersey": "5",
             "name": "Haxzel Quirós",
             "position": "D",
@@ -9841,6 +10034,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9892,7 +10086,7 @@
             "assists": 1
           },
           {
-            "id": "310004",
+            "id": "tm-yurguin-roman",
             "jersey": "55",
             "name": "Yurguin Román",
             "position": "D",
@@ -9901,6 +10095,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 1,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -9995,18 +10190,6 @@
             "age": 18,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 1,
-            "penalties": 0,
-            "assists": 0
-          },
-          {
-            "id": "3097949",
-            "jersey": "42",
-            "name": "Daniel González",
-            "position": "M",
-            "age": null,
-            "country": null,
-            "flag": null,
             "goals": 1,
             "penalties": 0,
             "assists": 0
@@ -10114,7 +10297,7 @@
             "assists": 0
           },
           {
-            "id": "3099934",
+            "id": "tm-joyfer-chal",
             "jersey": "41",
             "name": "Joyfer Chal",
             "position": "F",
@@ -10123,10 +10306,11 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "3135023",
+            "id": "tm-deyverjen-matthews",
             "jersey": "80",
             "name": "Deyverjen Matthews",
             "position": "F",
@@ -10135,6 +10319,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10150,21 +10335,34 @@
             "assists": 0
           },
           {
-            "id": "217562",
+            "id": "tm-arturo-campos",
             "jersey": null,
             "name": "Arturo Campos",
             "position": "F",
-            "age": 31,
+            "age": 30,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0,
             "injury": {
               "lesion": "Lesión de rodilla",
               "desde": "2025-01-23",
               "regreso": null
             }
+          },
+          {
+            "id": "399115",
+            "jersey": null,
+            "name": "Randy Vega",
+            "position": "F",
+            "age": 25,
+            "country": "Costa Rica",
+            "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+            "goals": 2,
+            "penalties": 0,
+            "assists": 0
           }
         ]
       },
@@ -10187,7 +10385,7 @@
             "assists": 0
           },
           {
-            "id": "105702",
+            "id": "tm-brayan-rodriguez",
             "jersey": "25",
             "name": "Brayan Rodríguez",
             "position": "G",
@@ -10196,6 +10394,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/nca.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10307,15 +10506,16 @@
             "assists": 0
           },
           {
-            "id": "261716",
+            "id": "tm-preston-kilwien",
             "jersey": "23",
             "name": "Preston Kilwien",
             "position": "D",
-            "age": 30,
+            "age": 29,
             "country": "Estados Unidos",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10395,7 +10595,7 @@
             "jersey": "18",
             "name": "Ricardo Peña",
             "position": "M",
-            "age": 22,
+            "age": 34,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
@@ -10403,15 +10603,16 @@
             "assists": 0
           },
           {
-            "id": "201917",
+            "id": "tm-johan-venegas",
             "jersey": "21",
             "name": "Johan Venegas",
             "position": "M",
-            "age": 38,
+            "age": 37,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 1,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10439,7 +10640,7 @@
             "assists": 0
           },
           {
-            "id": "207757",
+            "id": "tm-dylan-flores",
             "jersey": "80",
             "name": "Dylan Flores",
             "position": "M",
@@ -10448,6 +10649,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -10524,7 +10726,7 @@
             "assists": 0
           },
           {
-            "id": "3109140",
+            "id": "tm-fabian-chaves",
             "jersey": "24",
             "name": "Fabián Chaves",
             "position": "F",
@@ -10533,6 +10735,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10628,7 +10831,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7234.png",
         "players": [
           {
-            "id": "256558",
+            "id": "tm-bryan-segura",
             "jersey": "1",
             "name": "Bryan Segura",
             "position": "G",
@@ -10637,6 +10840,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10652,7 +10856,7 @@
             "assists": 0
           },
           {
-            "id": "401176",
+            "id": "tm-keymar-mclean",
             "jersey": "3",
             "name": "Keymar McLean",
             "position": "D",
@@ -10661,10 +10865,11 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "347490",
+            "id": "tm-rawy-rodriguez",
             "jersey": "4",
             "name": "Rawy Rodríguez",
             "position": "D",
@@ -10673,6 +10878,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10712,7 +10918,7 @@
             "assists": 1
           },
           {
-            "id": "357803",
+            "id": "tm-manuel-aguilar",
             "jersey": "12",
             "name": "Manuel Aguilar",
             "position": "D",
@@ -10721,10 +10927,11 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "241536",
+            "id": "tm-kenneth-guzman",
             "jersey": "14",
             "name": "Kenneth Guzmán",
             "position": "D",
@@ -10733,10 +10940,11 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "3100031",
+            "id": "tm-kenneth-carvajal",
             "jersey": "17",
             "name": "Kenneth Carvajal",
             "position": "D",
@@ -10745,18 +10953,20 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "350672",
+            "id": "tm-elian-quesada",
             "jersey": "18",
             "name": "Elián Quesada",
             "position": "D",
             "age": 21,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-            "goals": 1,
+            "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 1
           },
           {
@@ -10821,7 +11031,7 @@
             "assists": 1
           },
           {
-            "id": "157487",
+            "id": "tm-wilber-renteria",
             "jersey": "19",
             "name": "Wílber Rentería",
             "position": "M",
@@ -10830,10 +11040,11 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/col.png",
             "goals": 1,
             "penalties": 1,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "3100015",
+            "id": "tm-silvio-rodriguez",
             "jersey": "20",
             "name": "Silvio Rodríguez",
             "position": "M",
@@ -10842,6 +11053,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10857,15 +11069,16 @@
             "assists": 0
           },
           {
-            "id": "194438",
+            "id": "tm-joaquin-aguirre",
             "jersey": "23",
             "name": "Joaquín Aguirre",
             "position": "M",
-            "age": 31,
+            "age": 35,
             "country": "Uruguay",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
             "goals": 1,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10893,7 +11106,7 @@
             "assists": 0
           },
           {
-            "id": "265947",
+            "id": "tm-joshua-canales",
             "jersey": "32",
             "name": "Joshua Canales",
             "position": "M",
@@ -10902,6 +11115,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/hon.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10917,7 +11131,7 @@
             "assists": 0
           },
           {
-            "id": "3100030",
+            "id": "tm-erick-marin",
             "jersey": "8",
             "name": "Erick Marín",
             "position": "F",
@@ -10926,6 +11140,7 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10953,7 +11168,7 @@
             "assists": 1
           },
           {
-            "id": "5328245",
+            "id": "tm-cristopher-solano",
             "jersey": "70",
             "name": "Cristopher Solano",
             "position": "F",
@@ -10962,18 +11177,20 @@
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
-            "id": "286667",
+            "id": "tm-jose-pablo-cordoba",
             "jersey": "90",
             "name": "José Pablo Córdoba",
             "position": "F",
-            "age": 28,
+            "age": 27,
             "country": "Costa Rica",
             "flag": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
             "goals": 0,
             "penalties": 0,
+            "added": true,
             "assists": 0
           },
           {
@@ -10992,7 +11209,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-31T19:08:17.550Z",
+    "updatedAt": "2027-01-01T19:08:16.587Z",
     "stale": false
   },
   "coaches": {
